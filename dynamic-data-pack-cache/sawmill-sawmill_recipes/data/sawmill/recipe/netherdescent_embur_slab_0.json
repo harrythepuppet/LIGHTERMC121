@@ -1,0 +1,16 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "netherdescent:embur_hyphae"
+    },
+    {
+      "item": "netherdescent:stripped_embur_hyphae"
+    }
+  ],
+  "result": {
+    "id": "netherdescent:embur_slab",
+    "count": 8
+  },
+  "type": "sawmill:woodcutting"
+}

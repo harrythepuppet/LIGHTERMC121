@@ -1,0 +1,11 @@
+{
+  "group": "logs",
+  "ingredient": {
+    "item": "ancestral:petrified_log"
+  },
+  "result": {
+    "id": "ancestral:petrified_sign",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

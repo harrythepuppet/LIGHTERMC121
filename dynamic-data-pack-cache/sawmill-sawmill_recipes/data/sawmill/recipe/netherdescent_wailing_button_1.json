@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "netherdescent:wailing_planks"
+  },
+  "result": {
+    "id": "netherdescent:wailing_button",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

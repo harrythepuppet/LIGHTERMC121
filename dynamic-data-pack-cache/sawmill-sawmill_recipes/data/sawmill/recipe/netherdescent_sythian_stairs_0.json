@@ -1,0 +1,22 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "netherdescent:sythian_stem"
+    },
+    {
+      "item": "netherdescent:sythian_hyphae"
+    },
+    {
+      "item": "netherdescent:stripped_sythian_stem"
+    },
+    {
+      "item": "netherdescent:stripped_sythian_hyphae"
+    }
+  ],
+  "result": {
+    "id": "netherdescent:sythian_stairs",
+    "count": 4
+  },
+  "type": "sawmill:woodcutting"
+}

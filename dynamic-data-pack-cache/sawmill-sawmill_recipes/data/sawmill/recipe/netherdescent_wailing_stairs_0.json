@@ -1,0 +1,22 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "netherdescent:wailing_stem"
+    },
+    {
+      "item": "netherdescent:wailing_hyphae"
+    },
+    {
+      "item": "netherdescent:stripped_wailing_stem"
+    },
+    {
+      "item": "netherdescent:stripped_wailing_hyphae"
+    }
+  ],
+  "result": {
+    "id": "netherdescent:wailing_stairs",
+    "count": 4
+  },
+  "type": "sawmill:woodcutting"
+}

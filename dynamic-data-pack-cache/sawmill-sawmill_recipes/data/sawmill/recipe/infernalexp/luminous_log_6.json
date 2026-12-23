@@ -1,0 +1,11 @@
+{
+  "group": "log",
+  "ingredient": {
+    "item": "infernalexp:stripped_luminous_hyphae"
+  },
+  "result": {
+    "id": "infernalexp:stripped_luminous_stem",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

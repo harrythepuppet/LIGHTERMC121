@@ -1,0 +1,40 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 10857176 bytes. Error detail: Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (arena.cpp:193), pid=5664, tid=22056
+#
+# JRE version: Java(TM) SE Runtime Environment (26.0.2+10) (build 26.0.2+10-55)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (26.0.2+10-55, mixed mode, sharing, tiered, compressed class ptrs, z gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Xmx8192M -XX:MetaspaceSize=256M -Duser.language=en -Duser.country=US -Dlog4j.configurationFile=D:\Games\ATLauncher\assets\log_configs\client-1.12.xml -XX:+UseZGC -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -Djava.library.path=D:\Games\ATLauncher\temp\natives-07b3ba5791504c2e813a4621bb5ba2cf -Djna.tmpdir=D:\Games\ATLauncher\temp\natives-07b3ba5791504c2e813a4621bb5ba2cf -Dorg.lwjgl.system.SharedLibraryExtractPath=D:\Games\ATLauncher\temp\natives-07b3ba5791504c2e813a4621bb5ba2cf -Dio.netty.native.workdir=D:\Games\ATLauncher\temp\natives-07b3ba5791504c2e813a4621bb5ba2cf -Dminecraft.launcher.brand=ATLauncher -Dminecraft.launcher.version=3.4.43.0 -Djava.net.preferIPv6Addresses=system -DignoreList=client-extra,client-1.21.1.jar -DlibraryDirectory=D:\Games\ATLauncher\libraries --module-path=D:\Games\ATLauncher\libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar;D:\Games\ATLauncher\libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar;D:\Games\ATLauncher\libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar;D:\Games\ATLauncher\libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar;D:\Games\ATLauncher\libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar;D:\Games\ATLauncher\libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar;D:\Games\ATLauncher\libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar;D:\Games\ATLauncher\libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar --add-modules=ALL-MODULE-PATH --add-opens=java.base/java.util.jar=cpw.mods.securejarhandler --add-opens=java.base/java.lang.invoke=cpw.mods.securejarhandler --add-exports=java.base/sun.security.util=cpw.mods.securejarhandler --add-exports=jdk.naming.dns/com.sun.jndi.dns=java.naming -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics cpw.mods.bootstraplauncher.BootstrapLauncher --username HarryThePuppet --version 1.21.1 --gameDir D:\Games\ATLauncher\instances\LIGHTERMC121 --assetsDir D:\Games\ATLauncher\assets --assetIndex 17 --uuid 9aa1e045-4923-47ee-a807-2c4ac49725cd --accessToken eyJraWQiOiIwNDkxODEiLCJhbGciOiJSUzI1NiJ9.eyJ4dWlkIjoiMjUzNTQxMzI5NDExMTk0NyIsImFnZyI6IkFkdWx0Iiwic3ViIjoiYzY2ZGQxZDAtMDI0ZS00MmFlLWJkMzctNDRiOTc0ZGQ1YmZmIiwiYXV0aCI6IlhCT1giLCJucyI6ImRlZmF1bHQiLCJyb2xlcyI6W10sImlzcyI6ImF1dGhlbnRpY2F0aW9uIiwiZmxhZ3MiOlsibXVsdGlwbGF5ZXIiXSwicHJvZmlsZXMiOnsibWMiOiI5YWExZTA0NS00OTIzLTQ3ZWUtYTgwNy0yYzRhYzQ5NzI1Y2QifSwicG1pZCI6ImNkODU1ODc4LTQ2ZTktNTkzMi04Yjg0LWU5NTc2OGI2NzA3YiIsInBsYXRmb3JtIjoiUENfTEFVTkNIRVIiLCJ0aWQiOiJFOTlCMCIsInBmZCI6W3sidHlwZSI6Im1jIiwiaWQiOiI5YWExZTA0NS00OTIzLTQ3ZWUtYTgwNy0yYzRhYzQ5NzI1Y2QiLCJuYW1lIjoiSGFycnlUaGVQdXBwZXQifV0sInhpZCI6IjI1MzU0MTMyOTQxMTE5NDciLCJuYmYiOjE3OTY0Mzg5NTksImV4cCI6MTc5NjUyNTM1OSwiaWF0IjoxNzk2NDM4OTU5LCJhaWQiOiI5MDg5MDgxMi0wMGQxLTQ4YTgtOGQzZi0zODQ2NWVmNDNiNTgifQ.G5kOGzOOGzv4hcOv0VEFJdy2ThN5Uc8nJIF9J0vX8M5xkufqrFUYieOD30zCb-qRtM3mhUKmj-BIgQxuMKVACqmyqfJCJp8t2eu9-HHvoLcialU8eCVDEvlGUSgX37G96M-mvmdDq2nSSPpcu16M0eebkktR6kUfozZp8fXJvHs3qcYfyVmLzl8MjO_G-vPSCv7l0N4LgQFVeelDQuym2c-yKn2oyG198oy7gE_UhCGo92aLE0TEXVor8FIZSc4GNpbJ1K9K6Ie2bcaOhNbHkXZJCpHTaU1X7yOEg-hMrPof6kx6Td5v5co3Zw8nKifWTjFmqDtuQOWSyaJpfgQIHQ --userType msa --versionType release --fml.neoForgeVersion 21.1.268 --fml.fmlVersion 4.0.45 --fml.mcVersion 1.21.1 --fml.neoFormVersion 20240808.144430 --launchTarget forgeclient --width=1280 --height=720
+
+Host: AMD Ryzen 5 3600X 6-Core Processor             , 12 cores, 15G,  Windows 10 , 64 bit Build 19041 (10.0.19041.2913)
+Time: Sat Dec  5 23:36:32 2026 E. Europe Standard Time elapsed time: 140.837384 seconds (0d 0h 2m 20s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000016c17c7e4e0):  JavaThread "C2 CompilerThread2" daemon [_thread_in_native, id=22056, stack(0x0000000b65500000,0x0000000b65600000) (1024K)]
+
+
+Current CompileTask:
+C2:140838 56964       4       net.minecraft.network.protocol.common.custom.CustomPacketPayload$1::findCodec (50 bytes)
+
+Stack: [0x0000000b65500000,0x0000000b65600000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x7d6ea9]  (no source info available)

@@ -1,0 +1,16 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:date_log"
+    },
+    {
+      "item": "spawn:stripped_date_log"
+    }
+  ],
+  "result": {
+    "id": "everycomp:cab/spawn/date_shelf",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

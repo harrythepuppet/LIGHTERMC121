@@ -1,0 +1,17 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:date_log"
+    },
+    {
+      "item": "spawn:stripped_date_log"
+    }
+  ],
+  "result": {
+    "id": "spawn:date_chest_raft",
+    "count": 1
+  },
+  "ingredient_count": 3,
+  "type": "sawmill:woodcutting"
+}

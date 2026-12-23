@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "tag": "minecraft:planks"
+  },
+  "result": {
+    "id": "spelunkery:wooden_rail",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

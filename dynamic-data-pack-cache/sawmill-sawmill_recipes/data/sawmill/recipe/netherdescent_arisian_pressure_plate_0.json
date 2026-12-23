@@ -1,0 +1,22 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "netherdescent:arisian_log"
+    },
+    {
+      "item": "netherdescent:arisian_wood"
+    },
+    {
+      "item": "netherdescent:stripped_arisian_log"
+    },
+    {
+      "item": "netherdescent:stripped_arisian_wood"
+    }
+  ],
+  "result": {
+    "id": "netherdescent:arisian_pressure_plate",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

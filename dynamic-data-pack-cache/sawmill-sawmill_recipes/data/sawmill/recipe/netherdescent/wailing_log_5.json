@@ -1,0 +1,11 @@
+{
+  "group": "log",
+  "ingredient": {
+    "item": "netherdescent:wailing_hyphae"
+  },
+  "result": {
+    "id": "netherdescent:stripped_wailing_stem",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

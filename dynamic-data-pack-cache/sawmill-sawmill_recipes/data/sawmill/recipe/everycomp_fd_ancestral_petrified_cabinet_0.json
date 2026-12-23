@@ -1,0 +1,12 @@
+{
+  "group": "logs",
+  "ingredient": {
+    "item": "ancestral:petrified_log"
+  },
+  "result": {
+    "id": "everycomp:fd/ancestral/petrified_cabinet",
+    "count": 1
+  },
+  "ingredient_count": 2,
+  "type": "sawmill:woodcutting"
+}

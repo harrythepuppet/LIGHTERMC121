@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "netherdescent:sythian_planks"
+  },
+  "result": {
+    "id": "netherdescent:sythian_slab",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

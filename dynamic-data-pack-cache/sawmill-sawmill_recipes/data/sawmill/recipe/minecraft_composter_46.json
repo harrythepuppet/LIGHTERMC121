@@ -1,0 +1,11 @@
+{
+  "group": "logs",
+  "ingredient": {
+    "item": "ancestral:petrified_log"
+  },
+  "result": {
+    "id": "minecraft:composter",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

@@ -1,0 +1,11 @@
+{
+  "group": "log",
+  "ingredient": {
+    "item": "netherdescent:arisian_wood"
+  },
+  "result": {
+    "id": "netherdescent:stripped_arisian_wood",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

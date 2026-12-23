@@ -1,0 +1,50 @@
+/ct hand vanilla
+/reload
+/ct inventory
+/reload
+/ct hand vanilla
+/time set night
+/ct hand vanilla
+/reload
+/locate biome wild_wheat:wheat_field
+/tp @s 3572 269 3320
+/kill
+/time set day
+/ct hand vanilla
+/ct inventory
+/locate structure minecraft:mansion
+/locate structure nova_structures:illager_manor
+/tp @s -19840 ~ 1088
+/tp @s -2288 ~ -1088
+/locate structure nova_structures:witch_villa
+/tp @s -52912 ~ 17296
+/tp @s -2288 ~ -1088
+/ct hand vanilla
+/ct inventory
+/reload
+/locate structure manor
+/locate structure nova_structures:illager_manor
+/tp @s 17536 ~ 1904
+/locate biome undergroundworldbackport:glowshroom_cave
+/locate biome undergroundworldbackport:mushroom_cave
+/tp @s -195 -118 219
+/locate biome undergroundworldbackport:glowshroom_cave
+/locate biome minecraft:mushroom_fields
+/locate biome undergroundworldbackport:mushroom_cave
+/tp @s -2888 83 -3604
+/tp @s 408 -109 460
+/ct hand
+/locate structure minecraft:ancient_city
+/tp @s 1552 ~ -1968
+/tp @s 8552 ~ -5968
+/locate structure minecraft:ancient_city
+/tp @s 3664 ~ -4512
+/ct hand vanilla
+/summon bosses_of_mass_destruction:void_blossom
+/give @s minecraft:netherite_sword 1
+/ct hand vanilla
+/reload
+/ct hand vanilla
+/ct inventory
+/reload
+/ct hand vanilla

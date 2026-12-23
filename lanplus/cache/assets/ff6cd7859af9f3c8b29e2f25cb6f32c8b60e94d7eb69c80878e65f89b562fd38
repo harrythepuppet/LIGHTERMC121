@@ -1,0 +1,84 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.top_hat",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
+			},
+			"bones": [
+				{
+					"name": "hat",
+					"pivot": [0, 8, 0],
+					"cubes": [
+						{"origin": [-5.5, 7.5, -5.5], "size": [11, 1, 11], "inflate": 0.002, "uv": [0, 1]},
+						{"origin": [-4.25, 8.5, -4.25], "size": [8.5, 6, 8.5], "inflate": 0.002, "uv": [0, 12]}
+					]
+				},
+				{
+					"name": "band",
+					"parent": "hat",
+					"pivot": [0, 8, 0],
+					"cubes": [
+						{
+							"origin": [-4.5, 9, -4.5],
+							"size": [9, 1.25, 0.25],
+							"inflate": 0.002,
+							"uv": {
+								"north": {"uv": [0, 26], "uv_size": [9, 1]},
+								"east": {"uv": [11, 29], "uv_size": [1, 1]},
+								"south": {"uv": [9, 26], "uv_size": [9, 1]},
+								"west": {"uv": [12, 29], "uv_size": [1, 1]},
+								"up": {"uv": [18, 26], "uv_size": [9, 1]},
+								"down": {"uv": [0, 28], "uv_size": [9, -1]}
+							}
+						},
+						{
+							"origin": [-4.5, 9, 4.25],
+							"size": [9, 1.25, 0.25],
+							"inflate": 0.002,
+							"uv": {
+								"north": {"uv": [9, 27], "uv_size": [9, 1]},
+								"east": {"uv": [13, 29], "uv_size": [1, 1]},
+								"south": {"uv": [18, 27], "uv_size": [9, 1]},
+								"west": {"uv": [14, 29], "uv_size": [1, 1]},
+								"up": {"uv": [27, 26], "uv_size": [9, 1]},
+								"down": {"uv": [27, 28], "uv_size": [9, -1]}
+							}
+						},
+						{
+							"origin": [4.25, 9, -4.25],
+							"size": [0.25, 1.25, 8.5],
+							"inflate": 0.002,
+							"uv": {
+								"north": {"uv": [15, 29], "uv_size": [1, 1]},
+								"east": {"uv": [0, 28], "uv_size": [9, 1]},
+								"south": {"uv": [16, 29], "uv_size": [1, 1]},
+								"west": {"uv": [9, 28], "uv_size": [9, 1]},
+								"up": {"uv": [18, 28], "uv_size": [1, 9]},
+								"down": {"uv": [19, 37], "uv_size": [1, -9]}
+							}
+						},
+						{
+							"origin": [-4.5, 9, -4.25],
+							"size": [0.25, 1.25, 8.5],
+							"inflate": 0.002,
+							"uv": {
+								"north": {"uv": [17, 29], "uv_size": [1, 1]},
+								"east": {"uv": [20, 28], "uv_size": [9, 1]},
+								"south": {"uv": [20, 29], "uv_size": [1, 1]},
+								"west": {"uv": [0, 29], "uv_size": [9, 1]},
+								"up": {"uv": [9, 29], "uv_size": [1, 9]},
+								"down": {"uv": [10, 38], "uv_size": [1, -9]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "netherdescent:embur_hyphae"
+    },
+    {
+      "item": "netherdescent:stripped_embur_hyphae"
+    }
+  ],
+  "result": {
+    "id": "netherdescent:embur_trapdoor",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

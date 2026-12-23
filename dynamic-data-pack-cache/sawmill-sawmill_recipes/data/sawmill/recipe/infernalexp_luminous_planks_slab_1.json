@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "infernalexp:luminous_planks"
+  },
+  "result": {
+    "id": "infernalexp:luminous_planks_slab",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

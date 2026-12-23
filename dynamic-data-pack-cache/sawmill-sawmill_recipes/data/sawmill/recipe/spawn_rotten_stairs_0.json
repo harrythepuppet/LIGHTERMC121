@@ -1,0 +1,22 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:rotten_log"
+    },
+    {
+      "item": "spawn:rotten_wood"
+    },
+    {
+      "item": "spawn:stripped_rotten_log"
+    },
+    {
+      "item": "spawn:stripped_rotten_wood"
+    }
+  ],
+  "result": {
+    "id": "spawn:rotten_stairs",
+    "count": 4
+  },
+  "type": "sawmill:woodcutting"
+}

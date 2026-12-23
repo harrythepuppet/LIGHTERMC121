@@ -1,0 +1,39 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-11 01:32:25 +0200"
+    },
+    "done": true
+  },
+  "eclipticseasons:main/quest": {
+    "criteria": {
+      "tick": "2026-12-11 01:32:25 +0200"
+    },
+    "done": true
+  },
+  "betterdungeons:root": {
+    "criteria": {
+      "always": "2026-12-11 01:32:25 +0200"
+    },
+    "done": true
+  },
+  "eclipticseasons:main/base": {
+    "criteria": {
+      "tick": "2026-12-11 01:32:25 +0200"
+    },
+    "done": true
+  },
+  "betterdeserttemples:root": {
+    "criteria": {
+      "always": "2026-12-11 01:32:25 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-12-11 01:32:26 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

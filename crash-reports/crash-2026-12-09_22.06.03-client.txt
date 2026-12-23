@@ -1,0 +1,457 @@
+---- Minecraft Crash Report ----
+
+// Hi. I'm Connector, and I'm a crashaholic
+=========================
+SINYTRA CONNECTOR IS PRESENT!
+Please verify issues are not caused by Connector before reporting them to mod authors.
+If you're unsure, file a report on Connector's issue tracker found at https://github.com/Sinytra/Connector/issues.
+=========================
+
+
+// You should try our sister game, Minceraft!
+
+Time: 2026-12-09 22:06:03
+Description: Rendering overlay
+
+java.lang.IllegalStateException: Missing layer definitions: [ancestral:ancient_bell#main, ancestral:sculk_fangs#main]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.model.geom.LayerDefinitions.createRoots(LayerDefinitions.java:336) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.model.geom.EntityModelSet.onResourceManagerReload(EntityModelSet.java:24) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:entity_model_features.mixins.json:MixinEntityModelLoader from mod entity_model_features,pl:mixin:APP:entity_model_features.mixins.json:exporting.MixinEntityModelSet from mod entity_model_features,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceManagerReloadListener.lambda$reload$0(ResourceManagerReloadListener.java:15) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:connector_pre_launch:A}
+	at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:808) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$new$3(SimpleReloadInstance.java:69) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.measure_time.SimpleReloadInstanceMixin from mod modernfix,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:SimpleResourceReloadMixin from mod fabric_resource_loader_v0,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:justenoughstructures.mixins.json:BlockableEventLoopGuardMixin from mod justenoughstructures,pl:mixin:APP:c2me-base.mixins.json:access.IThreadExecutor from mod c2me_base,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,re:computing_frames,pl:connector_pre_launch:A,re:classloading,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:justenoughstructures.mixins.json:BlockableEventLoopGuardMixin from mod justenoughstructures,pl:mixin:APP:c2me-base.mixins.json:access.IThreadExecutor from mod c2me_base,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:111) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:justenoughstructures.mixins.json:BlockableEventLoopGuardMixin from mod justenoughstructures,pl:mixin:APP:c2me-base.mixins.json:access.IThreadExecutor from mod c2me_base,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1155) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:230) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:mixin:APP:DistantHorizons.neoforge.mixins.json:client.MixinMain from mod distanthorizons,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService(CommonClientLaunchHandler.java:32) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.model.geom.LayerDefinitions.createRoots(LayerDefinitions.java:336) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:classloading,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.model.geom.EntityModelSet.onResourceManagerReload(EntityModelSet.java:24) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:entity_model_features.mixins.json:MixinEntityModelLoader from mod entity_model_features,pl:mixin:APP:entity_model_features.mixins.json:exporting.MixinEntityModelSet from mod entity_model_features,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.ResourceManagerReloadListener.lambda$reload$0(ResourceManagerReloadListener.java:15) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,re:classloading,pl:connector_pre_launch:A}
+	at java.base/java.util.concurrent.CompletableFuture$UniRun.tryFire(CompletableFuture.java:808) ~[?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$new$3(SimpleReloadInstance.java:69) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.measure_time.SimpleReloadInstanceMixin from mod modernfix,pl:mixin:APP:fabric-resource-loader-v0.mixins.json:SimpleResourceReloadMixin from mod fabric_resource_loader_v0,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:148) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:justenoughstructures.mixins.json:BlockableEventLoopGuardMixin from mod justenoughstructures,pl:mixin:APP:c2me-base.mixins.json:access.IThreadExecutor from mod c2me_base,pl:mixin:A,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,re:computing_frames,pl:connector_pre_launch:A,re:classloading,pl:connector_pre_launch:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:122) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:justenoughstructures.mixins.json:BlockableEventLoopGuardMixin from mod justenoughstructures,pl:mixin:APP:c2me-base.mixins.json:access.IThreadExecutor from mod c2me_base,pl:mixin:A,pl:connector_pre_launch:A}
+-- Overlay render details --
+Details:
+	Overlay name: net.neoforged.neoforge.client.loading.NeoForgeLoadingOverlay
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.GameRenderer.render(GameRenderer.java:1084) ~[client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:easegui.mixins.json:GameRendererMixin from mod easegui,pl:mixin:APP:eclipticseasons.mixins.json:client.MixinGameRenderer from mod eclipticseasons,pl:mixin:APP:minecraft-cursor.mixins.json:GameRendererMixin from mod minecraft_cursor,pl:mixin:APP:entity_model_features.mixins.json:MixinGameRenderer from mod entity_model_features,pl:mixin:APP:entity_model_features.mixins.json:accessor.Mixin_GuiEntityTester from mod entity_model_features,pl:mixin:APP:entity_texture_features.mixins.json:MixinGameRenderer from mod entity_texture_features,pl:mixin:APP:turbofps.mixins.json:GameRendererMixin from mod turbofps,pl:mixin:APP:controlify.mixins.json:feature.oofinput.GameRendererMixin from mod controlify,pl:mixin:APP:controlify.mixins.json:feature.reacharound.GameRendererMixin from mod controlify,pl:mixin:APP:kubejs.mixins.json:GameRendererMixin from mod kubejs,pl:mixin:APP:immersivepanoramas.mixins.json:client.GameRendererMixin from mod immersivepanoramas,pl:mixin:APP:immersivepanoramas.mixins.json:client.GameRendererAccessor from mod immersivepanoramas,pl:mixin:APP:moonlight-common.mixins.json:GameRendererMixin from mod moonlight,pl:mixin:APP:axiom.mixins.json:render.MixinGameRenderer from mod axiom,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveGameRendererAccessor from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveGameRendererMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:LegacyOpeningGameMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveTerrainPipelineMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveTerrainShaderMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveTerrainChunksMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveTerrainProgramsMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveBlockEntityLightMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveBlockEntityMaterialMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveSignTextMixin from mod quickskin,pl:mixin:APP:quickskin-immersive.mixins.json:ImmersiveWorldViewMixin from mod quickskin,pl:mixin:APP:embeddium.mixins.json:features.gui.hooks.console.GameRendererMixin from mod embeddium,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.runTick(Minecraft.java:1195) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.Minecraft.run(Minecraft.java:807) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.main.Main.main(Main.java:230) [client-1.21.1-20240808.144430-srg.jar%23374!/:?] {re:mixin,pl:connector_pre_launch:A,pl:runtimedistcleaner:A,re:classloading,pl:mixin:APP:DistantHorizons.neoforge.mixins.json:client.MixinMain from mod distanthorizons,pl:mixin:A,pl:connector_pre_launch:A,pl:runtimedistcleaner:A}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:136) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:124) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService(CommonClientLaunchHandler.java:32) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4(CommonLaunchHandler.java:118) [loader-4.0.45.jar%23107!/:4.0] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.run(Launcher.java:103) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.Launcher.main(Launcher.java:74) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@11.0.5/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) [modlauncher-11.0.5.jar%23112!/:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.run(BootstrapLauncher.java:210) [bootstraplauncher-2.0.2.jar:?] {}
+	at cpw.mods.bootstraplauncher@2.0.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:69) [bootstraplauncher-2.0.2.jar:?] {}
+
+
+-- Uptime --
+Details:
+	JVM uptime: 26.796s
+	Wall uptime: 8.085s
+	High-res time: 24.631s
+	Client ticks: 75 ticks / 3.750s
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: No
+	Packs: vanilla, KubeJS Virtual Resource Pack [Before Mods, assets], fabric, KubeJS Virtual Resource Pack [Internal, assets], KubeJS Virtual Resource Pack [After Mods, assets], KubeJS File Resource Pack [assets], KubeJS Virtual Resource Pack [Last, assets]
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 26.0.2, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 1098907648 bytes (1048 MiB) / 6566182912 bytes (6262 MiB) up to 8589934592 bytes (8192 MiB)
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 3600X 6-Core Processor             
+	Identifier: AuthenticAMD Family 23 Model 113 Stepping 0
+	Microarchitecture: Zen 2
+	Frequency (GHz): 3.80
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Graphics card #0 name: AMD Radeon RX 5700 XT
+	Graphics card #0 vendor: Advanced Micro Devices, Inc.
+	Graphics card #0 VRAM (MiB): 8176.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.21045.5002
+	Memory slot #0 capacity (MiB): 8192.00
+	Memory slot #0 clockSpeed (GHz): 3.00
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 8192.00
+	Memory slot #1 clockSpeed (GHz): 3.00
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 29326.95
+	Virtual memory used (MiB): 25030.32
+	Swap memory total (MiB): 12992.00
+	Swap memory used (MiB): 1268.84
+	Space in storage for jna.tmpdir (MiB): available: 108554.25, total: 1907727.00
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 108554.25, total: 1907727.00
+	Space in storage for io.netty.native.workdir (MiB): available: 108554.25, total: 1907727.00
+	Space in storage for java.io.tmpdir (MiB): available: 58.08, total: 228224.13
+	Space in storage for workdir (MiB): available: 108554.25, total: 1907727.00
+	JVM Flags: 6 total; -Xmx8192M -XX:MetaspaceSize=256M -XX:+UseZGC -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics
+	Launched Version: 1.21.1
+	Launcher name: ATLauncher
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: AMD Radeon RX 5700 XT GL version 4.6.0 Core Profile Context 26.8.1.260806, ATI Technologies Inc.
+	Window size: 1920x1080
+	GFLW Platform: win32
+	GL Caps: Using framebuffer using OpenGL 3.2
+	GL debug messages: 
+	Is Modded: Definitely; Client brand changed to 'neoforge'
+	Universe: 400921fb54442d18
+	Type: Client (map_client.txt)
+	Graphics mode: fancy
+	Render Distance: 16/16 chunks
+	Resource Packs: vanilla, fabric
+	Current Language: en_us
+	Locale: en_US
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 12x AMD Ryzen 5 3600X 6-Core Processor 
+	Sinytra Connector: 2.0.0-beta.17+1.21.1
+		SINYTRA CONNECTOR IS PRESENT!
+		Please verify issues are not caused by Connector before reporting them to mod authors. If you're unsure, file a report on Connector's issue tracker.
+		Connector's issue tracker can be found at https://github.com/Sinytra/Connector/issues.
+		Installed Fabric mods:
+		| ================================================== | ============================== | ============================== | ==================== |
+		| bigger_end_cities-1.21.1-1.1.3_mapped_moj_1.21.1.j | Bigger Better End Cities       | bigendcitiesmod                | 1.21.1-1.1.3         |
+		| horse-stonks-1.0.1_mapped_moj_1.21.1.jar           | Horse Stonks                   | horsestonks                    | 1.0.1                |
+		| ancestral-1.0-1.21.1_mapped_moj_1.21.1.jar         | Ancestral                      | ancestral                      | 1.0.0                |
+		| Vertigo-1.2.7-MC1.21.1_mapped_moj_1.21.1.jar       | Vertigo                        | vertigo                        | 1.2.7                |
+		| Toffy'sHooks-fabric-1.21-2.2.2_mapped_moj_1.21.1.j | [Toffy's] HOOKS                | toffys_hooks                   | 2.2.2                |
+		| Axiom-6.0.5-for-MC1.21.1$axiomclientapi_mapped_moj | axiomclientapi                 | com_moulberry_axiomclientapi   | 1.0.80               |
+		| continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.j | Continuity                     | continuity                     | 3.0.0_1.21.neoforge  |
+		| Axiom-6.0.5-for-MC1.21.1$lattice-1.3.0_mapped_moj_ | Lattice                        | lattice                        | 1.3.0                |
+		| bundle-backportish-1.1.6+mc1.21.1_mapped_moj_1.21. | Bundle Backport-ish            | bundle_backportish             | 1.1.6_mc1.21.1       |
+		| fletching-datapack-1.0.0_mapped_moj_1.21.1.jar     | Fletching Datapack Recipes     | fletching_datapack             | 1.0.0                |
+		| ice-boat-nerf-1.1.1+MC1.21-1.21.1_mapped_moj_1.21. | Ice Boat Nerf                  | ice_boat_nerf                  | 1.1.1                |
+		| Vertigo-1.2.7-MC1.21.1$mixinsquared-fabric-0.2.0_m | MixinSquared                   | mixinsquared                   | 0.2.0                |
+		| fletching-expanded-0.1.3-1.21.1_mapped_moj_1.21.1. | Fletching Expanded             | fletching_expanded             | 0.1.3-1.21.1         |
+		| coordinatedcompass-1.2.1_mapped_moj_1.21.1.jar     | Coordinated Compass            | coordinatedcompass             | 1.2.1                |
+		| Axiom-6.0.5-for-MC1.21.1_mapped_moj_1.21.1.jar     | Axiom                          | axiom                          | 6.0.5                |
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclient
+	ModLauncher services: 
+		sponge-mixin-0.16.4+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.45.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.45.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.45.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar connector_loader TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		kotlinforforge@5.13.0
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		skinlayers3d-neoforge-1.11.4-mc1.21.1.jar         |3d-Skin-Layers                |skinlayers3d                  |1.11.4              |Manifest: NOSIGNATURE
+		Toffy'sHooks-fabric-1.21-2.2.2_mapped_moj_1.21.1.j|[Toffy's] HOOKS               |toffys_hooks                  |2.2.2               |Manifest: NOSIGNATURE
+		alchimiae-neoforge-1.0.0-1.21.1-sgd.jar           |Alchimiae Magicae             |alchimiae                     |1.0.0-1.21.1        |Manifest: 39:49:de:71:aa:93:11:75:fb:fa:30:e9:21:25:1c:45:a4:3c:1d:d8:d3:0c:26:bb:e0:ec:51:db:73:82:7e:d0
+		alfinolib-1.2.0-neoforge-1.21.1.jar               |AlfinoLib                     |alfinolib                     |1.2.0               |Manifest: NOSIGNATURE
+		amendments-1.21-2.3.5-neoforge.jar                |Amendments                    |amendments                    |1.21-2.3.5          |Manifest: NOSIGNATURE
+		ancestral-1.0-1.21.1_mapped_moj_1.21.1.jar        |Ancestral                     |ancestral                     |1.0.0               |Manifest: NOSIGNATURE
+		apollib-1.2.0-neoforge-21.1.jar                   |Apollib                       |apollib                       |1.2.0               |Manifest: NOSIGNATURE
+		appleskin-neoforge-mc1.21-3.0.9.jar               |AppleSkin                     |appleskin                     |3.0.9+mc1.21        |Manifest: NOSIGNATURE
+		aquafx-1.21.1-0.0.4.jar                           |AquaFX                        |aquafx                        |0.0.4               |Manifest: NOSIGNATURE
+		architectury-13.0.12-neoforge.jar                 |Architectury                  |architectury                  |13.0.12             |Manifest: NOSIGNATURE
+		atmospherics-2.6.5-mc-1.21.1.jar                  |Atmospherics                  |atmospherics                  |2.6.5               |Manifest: NOSIGNATURE
+		Axiom-6.0.5-for-MC1.21.1_mapped_moj_1.21.1.jar    |Axiom                         |axiom                         |6.0.5               |Manifest: NOSIGNATURE
+		Axiom-6.0.5-for-MC1.21.1$axiomclientapi_mapped_moj|axiomclientapi                |com_moulberry_axiomclientapi  |1.0.80              |Manifest: NOSIGNATURE
+		bannersails-1.0.0.jar                             |Banner Sails                  |bannersails                   |1.0.0               |Manifest: NOSIGNATURE
+		better-advanced-tooltips-2101.1.0-build.5.jar     |Better Advanced Tooltips      |betteradvancedtooltips        |2101.1.0-build.5    |Manifest: NOSIGNATURE
+		betterbastions-1.0.0+neoforge-1.21.1.jar          |Better Bastions               |betterbastions                |1.0.0               |Manifest: NOSIGNATURE
+		betterlootconditions-1.0.0.jar                    |Better Loot Conditions        |betterlootconditions          |1.0.0               |Manifest: NOSIGNATURE
+		betterphantoms-1.0.0.jar                          |Better Phantoms               |betterphantoms                |1.0.0               |Manifest: NOSIGNATURE
+		BetterF3-11.0.3-NeoForge-1.21.1.jar               |BetterF3                      |betterf3                      |11.0.3              |Manifest: NOSIGNATURE
+		BetterF3-Spark-Module-NeoForge-5.0.0.jar          |BetterF3 - Spark Module       |betterf3spark                 |5.0.0               |Manifest: NOSIGNATURE
+		bigger_end_cities-1.21.1-1.1.3_mapped_moj_1.21.1.j|Bigger Better End Cities      |bigendcitiesmod               |1.21.1-1.1.3        |Manifest: NOSIGNATURE
+		biomereplacer-3.1-hippo-neo.jar                   |Biome Replacer                |biome_replacer                |3.1-hippo           |Manifest: NOSIGNATURE
+		blueprint-1.21.1-8.2.1.jar                        |Blueprint                     |blueprint                     |8.2.1               |Manifest: NOSIGNATURE
+		bookshelf-neoforge-1.21.1-21.1.81.jar             |Bookshelf                     |bookshelf                     |21.1.81             |Manifest: NOSIGNATURE
+		BOMD-NeoForge-1.21-1.3.3.jar                      |Bosses of Mass Destruction    |bosses_of_mass_destruction    |1.3.3               |Manifest: NOSIGNATURE
+		bundle-backportish-1.1.6+mc1.21.1_mapped_moj_1.21.|Bundle Backport-ish           |bundle_backportish            |1.1.6_mc1.21.1      |Manifest: NOSIGNATURE
+		CerbonsAPI-NeoForge-1.21-1.3.0.jar                |Cerbons API                   |cerbons_api                   |1.3.0               |Manifest: NOSIGNATURE
+		cloth-config-15.0.140-neoforge.jar                |Cloth Config v15 API          |cloth_config                  |15.0.140            |Manifest: NOSIGNATURE
+		codecui-neoforge-1.21.1-1.4.13.jar                |CodecUI                       |codecui                       |1.21.1-1.4.13       |Manifest: NOSIGNATURE
+		collective-1.21.1-8.89.jar                        |Collective                    |collective                    |8.89                |Manifest: NOSIGNATURE
+		c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar      |Concurrent Chunk Management En|c2me                          |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-base-mc1.21.1-0.4.0-alpha.0.124-all.|Concurrent Chunk Management En|c2me_base                     |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-client-uncapvd-mc1.21.1-0.4.0-alpha.|Concurrent Chunk Management En|c2me_client_uncapvd           |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-fixes-chunkio-threading-issues-mc1.2|Concurrent Chunk Management En|c2me_fixes_chunkio_threading_i|0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-fixes-general-threading-issues-mc1.2|Concurrent Chunk Management En|c2me_fixes_general_threading_i|0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-fixes-worldgen-threading-issues-mc1.|Concurrent Chunk Management En|c2me_fixes_worldgen_threading_|0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-fixes-worldgen-vanilla-bugs-mc1.21.1|Concurrent Chunk Management En|c2me_fixes_worldgen_vanilla_bu|0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-notickvd-mc1.21.1-0.4.0-alpha.0.124.|Concurrent Chunk Management En|c2me_notickvd                 |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-chunkio-mc1.21.1-0.4.0-alpha.0.|Concurrent Chunk Management En|c2me_opts_chunkio             |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-dfc-mc1.21.1-0.4.0-alpha.0.124.|Concurrent Chunk Management En|c2me_opts_dfc                 |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-worldgen-general-mc1.21.1-0.4.0|Concurrent Chunk Management En|c2me_opts_worldgen_general    |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-math-mc1.21.1-0.4.0-alpha.0.124|Concurrent Chunk Management En|c2me_opts_math                |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-allocs-mc1.21.1-0.4.0-alpha.0.1|Concurrent Chunk Management En|c2me_opts_allocs              |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-natives-math-mc1.21.1-0.4.0-alp|Concurrent Chunk Management En|c2me_opts_natives_math        |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-scheduling-mc1.21.1-0.4.0-alpha|Concurrent Chunk Management En|c2me_opts_scheduling          |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-opts-worldgen-vanilla-mc1.21.1-0.4.0|Concurrent Chunk Management En|c2me_opts_worldgen_vanilla    |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-rewrites-chunkio-mc1.21.1-0.4.0-alph|Concurrent Chunk Management En|c2me_rewrites_chunkio         |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-rewrites-chunk-system-mc1.21.1-0.4.0|Concurrent Chunk Management En|c2me_rewrites_chunk_system    |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-server-utils-mc1.21.1-0.4.0-alpha.0.|Concurrent Chunk Management En|c2me_server_utils             |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		c2me-neoforge-threading-lighting-mc1.21.1-0.4.0-al|Concurrent Chunk Management En|c2me_threading_lighting       |0.4.0-alpha.0.124+1.|Manifest: NOSIGNATURE
+		ctm-267602-5587515.jar                            |ConnectedTexturesMod          |ctm                           |1.21-1.2.1+3        |Manifest: NOSIGNATURE
+		continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.j|Continuity                    |continuity                    |3.0.0_1.21.neoforge |Manifest: NOSIGNATURE
+		controlify-3.0.1+lts+1.21.1-neoforge.jar          |Controlify                    |controlify                    |3.0.1+lts+1.21.1-neo|Manifest: NOSIGNATURE
+		Controlling-neoforge-1.21.1-19.0.7.jar            |Controlling                   |controlling                   |19.0.7              |Manifest: NOSIGNATURE
+		coordinatedcompass-1.2.1_mapped_moj_1.21.1.jar    |Coordinated Compass           |coordinatedcompass            |1.2.1               |Manifest: NOSIGNATURE
+		copperagebackport-neoforge-1.21.1-0.1.5.1-pre.jar |Copper Age Backport           |copperagebackport             |0.1.5.1-pre         |Manifest: NOSIGNATURE
+		CraftTweaker-neoforge-1.21.1-21.0.38.jar          |CraftTweaker                  |crafttweaker                  |21.0.38             |Manifest: NOSIGNATURE
+		cupboard-1.21.1-4.2.jar                           |Cupboard mod                  |cupboard                      |4.2                 |Manifest: NOSIGNATURE
+		cushionwool-1.0.0.jar                             |Cushion Wool                  |cushionwool                   |1.0.0               |Manifest: NOSIGNATURE
+		cpa-5.9.10-neoforge+1.21.1.jar                    |Custom Player Animations      |cpa                           |5.9.10              |Manifest: NOSIGNATURE
+		customvillagertrades-neoforge-21.26.3.jar         |Custom Villager Trades        |customvillagertrades          |21.26.0             |Manifest: NOSIGNATURE
+		damagenumbers-1.4.1-neoforge.jar                  |Damage Numbers                |damagenumbers                 |1.4.1-neoforge      |Manifest: NOSIGNATURE
+		DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar  |Distant Horizons              |distanthorizons               |3.3.3               |Manifest: NOSIGNATURE
+		distant_horizons_memory_fix-0.1.1.jar             |Distant Horizons Memory Fix   |distant_horizons_memory_fix   |0.1.1               |Manifest: NOSIGNATURE
+		dungeonguard-1.2.0.jar                            |Dungeon Guard                 |dungeonguard                  |1.2.0               |Manifest: NOSIGNATURE
+		dungeons-and-taverns-v4.4.4 [NeoForge].jar        |Dungeons and Taverns          |mr_dungeons_andtaverns        |1-v4.4.4            |Manifest: NOSIGNATURE
+		dynamicfx-neoforge-1.21.1-1.0.6.jar               |DynamicFX                     |dynamicfx                     |1.0.6               |Manifest: NOSIGNATURE
+		easegui-neoforge-1.0.0+1.21.1.jar                 |EaseGUI                       |easegui                       |1.0.0+1.21.1        |Manifest: NOSIGNATURE
+		easynametags-1.21.1-a.jar                         |EasyNameTags                  |easynametags                  |1.21.1-a            |Manifest: NOSIGNATURE
+		echogates-mc1.21.1-v2.1.0.jar                     |Echo Gates                    |echogates                     |2.0.0               |Manifest: NOSIGNATURE
+		EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar    |Ecliptic Seasons              |eclipticseasons               |0.15.6.0.1          |Manifest: NOSIGNATURE
+		EclipticSeasonsNS-1.21.1-neoforge-1.0.jar         |Ecliptic Seasons - Nature's Sp|es_x_ns                       |1.0                 |Manifest: NOSIGNATURE
+		elder_guardian_enhanced-1.0.0-neoforge-1.21.1.jar |Elder Guardian Enhanced       |elder_guardian_enhanced       |1.0.0               |Manifest: NOSIGNATURE
+		elytrarework-1.21.1-neoforge-1.0.0.jar            |Elytra Rework                 |elytrarework                  |1.0.0               |Manifest: NOSIGNATURE
+		embeddium-1.0.15+mc1.21.1.jar                     |Embeddium                     |embeddium                     |1.0.15+mc1.21.1     |Manifest: NOSIGNATURE
+		EmisKiln_NeoForge_1.20.4-1.21.11_v1.1.0.jar       |Emi's Kiln                    |emis_kiln                     |1.1.0               |Manifest: NOSIGNATURE
+		enchanting_rework-1.21.1-neoforge-1.0.jar         |Enchanting Rework             |enchanting_rework             |1.0                 |Manifest: NOSIGNATURE
+		er_table-1.21.1-neoforge-1.0.jar                  |Enchanting Rework: Table      |er_table                      |1.0                 |Manifest: NOSIGNATURE
+		enchdesc-neoforge-1.21.1-21.1.11.jar              |EnchantmentDescriptions       |enchdesc                      |21.1.11             |Manifest: NOSIGNATURE
+		entity_model_features-3.3.15-1.21-neoforge.jar    |Entity Model Features         |entity_model_features         |3.3.15              |Manifest: NOSIGNATURE
+		entity_sound_features-0.8.2-1.21-neoforge.jar     |Entity Sound Features         |entity_sound_features         |0.8.2               |Manifest: NOSIGNATURE
+		entity_texture_features-7.2.8-1.21-neoforge.jar   |Entity Texture Features       |entity_texture_features       |7.2.8               |Manifest: NOSIGNATURE
+		everycomp-1.21-2.11.63-neoforge.jar               |Every Compat                  |everycomp                     |1.21-2.11.63        |Manifest: NOSIGNATURE
+		fwa-1.21.1-neoforge-1.3.10.jar                    |Fancy World Animations        |fwa                           |1.3.10              |Manifest: NOSIGNATURE
+		FarmersDelight-1.21.1-1.3.4.jar                   |Farmer's Delight              |farmersdelight                |1.3.4               |Manifest: NOSIGNATURE
+		ferritecore-7.0.3-neoforge.jar                    |Ferrite Core                  |ferritecore                   |7.0.3               |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
+		fight_club-neoforge-1.21.1-1.1.1.jar              |Fight Club                    |fight_club                    |1.1.1               |Manifest: NOSIGNATURE
+		firststeps-1.21.1-neoforge-0.1.0.jar              |First Steps                   |firststeps                    |0.1.0               |Manifest: NOSIGNATURE
+		fletching-datapack-1.0.0_mapped_moj_1.21.1.jar    |Fletching Datapack Recipes    |fletching_datapack            |1.0.0               |Manifest: NOSIGNATURE
+		fletching-expanded-0.1.3-1.21.1_mapped_moj_1.21.1.|Fletching Expanded            |fletching_expanded            |0.1.3-1.21.1        |Manifest: NOSIGNATURE
+		forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar    |Forgified Fabric API          |fabric_api                    |0.116.15+2.3.6+1.21.|Manifest: NOSIGNATURE
+		fabric-api-base-0.4.42+d1308ded19.jar             |Forgified Fabric API Base     |fabric_api_base               |0.4.42+d1308ded19   |Manifest: NOSIGNATURE
+		fabric-api-lookup-api-v1-1.6.72+6244b11119.jar    |Forgified Fabric API Lookup AP|fabric_api_lookup_api_v1      |1.6.72+6244b11119   |Manifest: NOSIGNATURE
+		fabric-biome-api-v1-13.0.31+1e62d33c19.jar        |Forgified Fabric Biome API (v1|fabric_biome_api_v1           |13.0.31+1e62d33c19  |Manifest: NOSIGNATURE
+		fabric-block-api-v1-1.1.0+b0c22bb819.jar          |Forgified Fabric Block API (v1|fabric_block_api_v1           |1.1.0+b0c22bb819    |Manifest: NOSIGNATURE
+		fabric-blockrenderlayer-v1-1.1.52+c290471319.jar  |Forgified Fabric BlockRenderLa|fabric_blockrenderlayer_v1    |1.1.52+c290471319   |Manifest: NOSIGNATURE
+		fabric-block-view-api-v2-1.0.11+e9036fd419.jar    |Forgified Fabric BlockView API|fabric_block_view_api_v2      |1.0.11+e9036fd419   |Manifest: NOSIGNATURE
+		fabric-client-tags-api-v1-1.2.0+5adff2d719.jar    |Forgified Fabric Client Tags  |fabric_client_tags_api_v1     |1.2.0+5adff2d719    |Manifest: NOSIGNATURE
+		fabric-command-api-v2-2.2.28+36d727be19.jar       |Forgified Fabric Command API (|fabric_command_api_v2         |2.2.28+36d727be19   |Manifest: NOSIGNATURE
+		fabric-content-registries-v0-8.0.19+5e0d320019.jar|Forgified Fabric Content Regis|fabric_content_registries_v0  |8.0.19+5e0d320019   |Manifest: NOSIGNATURE
+		fabric-convention-tags-v1-2.1.7+7f945d5b19.jar    |Forgified Fabric Convention Ta|fabric_convention_tags_v1     |2.1.7+7f945d5b19    |Manifest: NOSIGNATURE
+		fabric-convention-tags-v2-2.12.0+75d3639619.jar   |Forgified Fabric Convention Ta|fabric_convention_tags_v2     |2.12.0+75d3639619   |Manifest: NOSIGNATURE
+		fabric-data-attachment-api-v1-1.4.7+26d408aa19.jar|Forgified Fabric Data Attachme|fabric_data_attachment_api_v1 |1.4.7+26d408aa19    |Manifest: NOSIGNATURE
+		fabric-data-generation-api-v1-20.3.0+3e2bcb4b19.ja|Forgified Fabric Data Generati|fabric_data_generation_api_v1 |20.3.0+3e2bcb4b19   |Manifest: NOSIGNATURE
+		fabric-entity-events-v1-1.8.0+e46a02ca19.jar      |Forgified Fabric Entity Events|fabric_entity_events_v1       |1.8.0+e46a02ca19    |Manifest: NOSIGNATURE
+		fabric-events-interaction-v0-0.7.14+057f5afd19.jar|Forgified Fabric Events Intera|fabric_events_interaction_v0  |0.7.14+057f5afd19   |Manifest: NOSIGNATURE
+		fabric-game-rule-api-v1-1.0.53+36d727be19.jar     |Forgified Fabric Game Rule API|fabric_game_rule_api_v1       |1.0.53+36d727be19   |Manifest: NOSIGNATURE
+		fabric-gametest-api-v1-2.0.5+29f188ce19.jar       |Forgified Fabric Game Test API|fabric_gametest_api_v1        |2.0.5+29f188ce19    |Manifest: NOSIGNATURE
+		fabric-item-api-v1-11.3.0+b24c12f719.jar          |Forgified Fabric Item API (v1)|fabric_item_api_v1            |11.3.0+b24c12f719   |Manifest: NOSIGNATURE
+		fabric-item-group-api-v1-4.1.7+e324903319.jar     |Forgified Fabric Item Group AP|fabric_item_group_api_v1      |4.1.7+e324903319    |Manifest: NOSIGNATURE
+		fabric-key-binding-api-v1-1.0.47+62cc7ce119.jar   |Forgified Fabric Key Binding A|fabric_key_binding_api_v1     |1.0.47+62cc7ce119   |Manifest: NOSIGNATURE
+		fabric-lifecycle-events-v1-2.6.0+e40d8add19.jar   |Forgified Fabric Lifecycle Eve|fabric_lifecycle_events_v1    |2.6.0+e40d8add19    |Manifest: NOSIGNATURE
+		fabric-loot-api-v2-3.0.15+a3ee712d19.jar          |Forgified Fabric Loot API (v2)|fabric_loot_api_v2            |3.0.15+a3ee712d19   |Manifest: NOSIGNATURE
+		fabric-loot-api-v3-1.0.3+333dfad919.jar           |Forgified Fabric Loot API (v3)|fabric_loot_api_v3            |1.0.3+333dfad919    |Manifest: NOSIGNATURE
+		fabric-message-api-v1-6.0.14+6a754fce19.jar       |Forgified Fabric Message API (|fabric_message_api_v1         |6.0.14+6a754fce19   |Manifest: NOSIGNATURE
+		fabric-model-loading-api-v1-2.1.0+6e8f52c719.jar  |Forgified Fabric Model Loading|fabric_model_loading_api_v1   |2.1.0+6e8f52c719    |Manifest: NOSIGNATURE
+		fabric-networking-api-v1-4.3.1+204211bf19.jar     |Forgified Fabric Networking AP|fabric_networking_api_v1      |4.3.1+204211bf19    |Manifest: NOSIGNATURE
+		fabric-object-builder-api-v1-15.2.1+cc242efd19.jar|Forgified Fabric Object Builde|fabric_object_builder_api_v1  |15.2.1+cc242efd19   |Manifest: NOSIGNATURE
+		fabric-particles-v1-4.0.2+824f924c19.jar          |Forgified Fabric Particles (v1|fabric_particles_v1           |4.0.2+824f924c19    |Manifest: NOSIGNATURE
+		fabric-recipe-api-v1-5.0.16+59440bcc19.jar        |Forgified Fabric Recipe API (v|fabric_recipe_api_v1          |5.0.16+59440bcc19   |Manifest: NOSIGNATURE
+		fabric-registry-sync-v0-5.3.2+f9aace1619.jar      |Forgified Fabric Registry Sync|fabric_registry_sync_v0       |5.3.2+f9aace1619    |Manifest: NOSIGNATURE
+		fabric-renderer-indigo-1.7.1+9125b6dc19.jar       |Forgified Fabric Renderer - In|fabric_renderer_indigo        |1.7.1+9125b6dc19    |Manifest: NOSIGNATURE
+		fabric-renderer-api-v1-3.4.1+9125b6dc19.jar       |Forgified Fabric Renderer API |fabric_renderer_api_v1        |3.4.1+9125b6dc19    |Manifest: NOSIGNATURE
+		fabric-renderer-registries-v1-3.2.69+df3654b319.ja|Forgified Fabric Renderer Regi|fabric_renderer_registries_v1 |3.2.69+df3654b319   |Manifest: NOSIGNATURE
+		fabric-rendering-v1-5.1.0+1a09bd5a19.jar          |Forgified Fabric Rendering (v1|fabric_rendering_v1           |5.1.0+1a09bd5a19    |Manifest: NOSIGNATURE
+		fabric-rendering-data-attachment-v1-0.3.49+73761d2|Forgified Fabric Rendering Dat|fabric_rendering_data_attachme|0.3.49+73761d2e19   |Manifest: NOSIGNATURE
+		fabric-rendering-fluids-v1-3.1.6+ddc51b4719.jar   |Forgified Fabric Rendering Flu|fabric_rendering_fluids_v1    |3.1.6+ddc51b4719    |Manifest: NOSIGNATURE
+		fabric-resource-conditions-api-v1-4.3.0+5bdd099819|Forgified Fabric Resource Cond|fabric_resource_conditions_api|4.3.0+5bdd099819    |Manifest: NOSIGNATURE
+		fabric-resource-loader-v0-1.3.1+4ea8954419.jar    |Forgified Fabric Resource Load|fabric_resource_loader_v0     |1.3.1+4ea8954419    |Manifest: NOSIGNATURE
+		fabric-screen-api-v1-2.0.26+9991ca2f19.jar        |Forgified Fabric Screen API (v|fabric_screen_api_v1          |2.0.26+9991ca2f19   |Manifest: NOSIGNATURE
+		fabric-screen-handler-api-v1-1.3.91+8dbc56dd19.jar|Forgified Fabric Screen Handle|fabric_screen_handler_api_v1  |1.3.91+8dbc56dd19   |Manifest: NOSIGNATURE
+		fabric-sound-api-v1-1.0.23+10b84f8419.jar         |Forgified Fabric Sound API (v1|fabric_sound_api_v1           |1.0.23+10b84f8419   |Manifest: NOSIGNATURE
+		fabric-tag-api-v1-1.3.0+3e2bcb4b19.jar            |Forgified Fabric Tag API (v1) |fabric_tag_api_v1             |1.3.0+3e2bcb4b19    |Manifest: NOSIGNATURE
+		fabric-transfer-api-v1-5.4.4+6244b11119.jar       |Forgified Fabric Transfer API |fabric_transfer_api_v1        |5.4.4+6244b11119    |Manifest: NOSIGNATURE
+		fabric-transitive-access-wideners-v1-6.2.0+6c854b6|Forgified Fabric Transitive Ac|fabric_transitive_access_widen|6.2.0+6c854b6f19    |Manifest: NOSIGNATURE
+		FFG-Neo-Forge-1.21.1-2.3.0.jar                    |Fragments Of The Final Gate   |epfragments73                 |2.3.0               |Manifest: NOSIGNATURE
+		gallery-1.21.1-2.0.2.jar                          |Gallery                       |gallery                       |2.0.2               |Manifest: NOSIGNATURE
+		geckolib-neoforge-1.21.1-4.9.6.jar                |GeckoLib 4                    |geckolib                      |4.9.6               |Manifest: NOSIGNATURE
+		Geophilic v3.7.mod.jar                            |Geophilic                     |geophilic                     |3.7                 |Manifest: NOSIGNATURE
+		horse-stonks-1.0.1_mapped_moj_1.21.1.jar          |Horse Stonks                  |horsestonks                   |1.0.1               |Manifest: NOSIGNATURE
+		horseman-neoforge-1.21.1-1.5.13.jar               |Horseman                      |horseman                      |1.5.13              |Manifest: NOSIGNATURE
+		TreeChop-1.21.1-neoforge-0.19.3.jar               |HT's TreeChop                 |treechop                      |0.19.3              |Manifest: NOSIGNATURE
+		ice-boat-nerf-1.1.1+MC1.21-1.21.1_mapped_moj_1.21.|Ice Boat Nerf                 |ice_boat_nerf                 |1.1.1               |Manifest: NOSIGNATURE
+		immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar    |Immersive Hotbar              |immersivehotbar               |1.3.0-neoforge-1.21-|Manifest: NOSIGNATURE
+		immersivepanoramas-neoforge-1.1-1.21.1.jar        |Immersive Panoramas           |immersivepanoramas            |1.1-1.21.1          |Manifest: NOSIGNATURE
+		infernalexp-neoforge-1.21.1-0.3.22.jar            |Infernal Expansion            |infernalexp                   |0.3.22              |Manifest: NOSIGNATURE
+		inventory-item-groups-1.5.3-neoforge+1.21.jar     |Inventory Item Groups         |inventory_item_groups         |1.5.3-neoforge+1.21 |Manifest: NOSIGNATURE
+		invtweaks-1.21.1-1.4.0.jar                        |Inventory Tweaks Refoxed      |invtweaks                     |1.21.1-1.4.0        |Manifest: NOSIGNATURE
+		takesapillage-neoforge-1.0.13+mc1.21.1.jar        |It Takes a Pillage Continuatio|takesapillage                 |1.0.13              |Manifest: NOSIGNATURE
+		jeb_1_21_1-1.1.3-1.21.jar                         |JEB_1.21.1                    |jeb_1_21_1                    |1.1.3-1.21          |Manifest: NOSIGNATURE
+		jei-1.21.1-neoforge-19.76.1.484.jar               |Just Enough Items             |jei                           |19.76.1.484         |Manifest: NOSIGNATURE
+		JustEnoughStructures-neoforge-1.21.1-1.3.0.jar    |Just Enough Structures        |justenoughstructures          |1.3.0               |Manifest: NOSIGNATURE
+		thedarkcolour.kffmod-5.13.0.jar                   |Kotlin For Forge              |kotlinforforge                |5.13.0              |Manifest: NOSIGNATURE
+		kubejs-neoforge-2101.7.2-build.381.jar            |KubeJS                        |kubejs                        |2101.7.2-build.381  |Manifest: NOSIGNATURE
+		kubejsadditions-neoforge-1.21.1-6.0.0.jar         |KubeJS Additions              |kubejsadditions               |1.21.1-6.0.0        |Manifest: NOSIGNATURE
+		kubejstweaks-1.0.7.jar                            |KubeJS Tweaks                 |kubejstweaks                  |1.0.7               |Manifest: NOSIGNATURE
+		larion-neoforge-1.21.1-4.3.0.jar                  |Larion World Generation       |larion                        |4.3.0               |Manifest: NOSIGNATURE
+		Axiom-6.0.5-for-MC1.21.1$lattice-1.3.0_mapped_moj_|Lattice                       |lattice                       |1.3.0               |Manifest: NOSIGNATURE
+		limitlesscontainers-neoforge-21.1.0.jar           |Limitless Containers          |limitlesscontainers           |21.1.0              |Manifest: NOSIGNATURE
+		lithostitched-1.8.1-neoforge-21.1.jar             |Lithostitched                 |lithostitched                 |1.8.1               |Manifest: NOSIGNATURE
+		LocatorBar-neoforge-1.3.0+1.21.1.jar              |Locator Bar                   |locatorbar                    |1.3.0               |Manifest: NOSIGNATURE
+		lootjs-neoforge-1.21.1-3.7.0.jar                  |LootJS                        |lootjs                        |1.21.1-3.7.0        |Manifest: NOSIGNATURE
+		map_atlases-1.21-7.0.1-neoforge.jar               |Map Atlases                   |map_atlases                   |1.21-7.0.1          |Manifest: NOSIGNATURE
+		mezz_config-1.21.1-neoforge-0.7.1.jar             |MezzConfig                    |mezz_config                   |0.7.1               |Manifest: NOSIGNATURE
+		client-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		minecraft-cursor-neoforge-3.11.3+1.21.1.jar       |Minecraft Cursor              |minecraft_cursor              |3.11.3+1.21.1       |Manifest: NOSIGNATURE
+		Vertigo-1.2.7-MC1.21.1$mixinsquared-fabric-0.2.0_m|MixinSquared                  |mixinsquared                  |0.2.0               |Manifest: NOSIGNATURE
+		ModernMinecarts_1.3.1_NeoForge_1.21-1.21.1.jar    |Modern Minecarts              |modernminecarts               |1.3.1-1.21.1        |Manifest: NOSIGNATURE
+		modernfix-neoforge-5.28.0-mc1.21.1.jar            |ModernFix                     |modernfix                     |5.28.0+mc1.21.1     |Manifest: NOSIGNATURE
+		moonlight-1.21.1-3.9.2-neoforge.jar               |Moonlight Lib                 |moonlight                     |1.21.1-3.9.2        |Manifest: NOSIGNATURE
+		MoreBannerFeatures-2.4.2-1.21.1-neoforge.jar      |More Banner Features          |mbf                           |2.4.2               |Manifest: NOSIGNATURE
+		MouseTweaks-neoforge-mc1.21-2.26.1.jar            |Mouse Tweaks                  |mousetweaks                   |2.26.1              |Manifest: NOSIGNATURE
+		namedenderchests-0.1.0-neoforge-1.21.1.jar        |Named Ender Chests            |namedenderchests              |0.1.0               |Manifest: NOSIGNATURE
+		naturalist-2.0.7-neoforge-1.21.1.jar              |Naturalist                    |naturalist                    |2.0.7               |Manifest: NOSIGNATURE
+		natures_spirit-2.3.2-1.21.1.jar                   |Nature's Spirit               |natures_spirit                |2.3.2-1.21.1        |Manifest: NOSIGNATURE
+		neo_language_reload-1.0.0.jar                     |Neo Language Reload           |neo_language_reload           |1.0.0               |Manifest: NOSIGNATURE
+		neoforge-21.1.268-universal.jar                   |NeoForge                      |neoforge                      |21.1.268            |Manifest: NOSIGNATURE
+		NetherChested-v21.1.1-1.21.1-NeoForge.jar         |Nether Chested                |netherchested                 |21.1.1              |Manifest: NOSIGNATURE
+		netherdepthsupgrade-3.3-1.21.1-NeoForge.jar       |Nether Depths Upgrade         |netherdepthsupgrade           |3.3                 |Manifest: NOSIGNATURE
+		Nether-Descent-NeoForge-1.0.14-mc1.21.1.jar       |Nether Descent                |netherdescent                 |1.0.14              |Manifest: NOSIGNATURE
+		nightosphere-3.2.jar                              |Nightosphere                  |mr_nightosphere               |3.2                 |Manifest: NOSIGNATURE
+		no-debug-screen-1.0.5.jar                         |No F3/Debug Screen            |mr_no_debugscreen             |1.0.5               |Manifest: NOSIGNATURE
+		NoSurfaceLava-1.2+1.21.x-26.3.jar                 |No Surface Lava               |no_surface_lava               |1.2                 |Manifest: NOSIGNATURE
+		noisium-neoforge-2.7.0+mc1.21-1.21.1.jar          |Noisium                       |noisium                       |2.7.0+mc1.21-1.21.1 |Manifest: NOSIGNATURE
+		NotEnoughTrials-1.21-v7.1-Neoforge.jar            |Not Enough Trials             |notenoughtrials               |7.1                 |Manifest: NOSIGNATURE
+		NETMiscCompat-1.21-v2.0.jar                       |Not Enough Trials Miscellaneou|miscnetcompat                 |2.0                 |Manifest: NOSIGNATURE
+		Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar |Oh The Trees You'll Grow      |ohthetreesyoullgrow           |5.3.6               |Manifest: NOSIGNATURE
+		onetoonenethertravel-0.1.0.jar                    |One To One Nether Travel      |onetoonenethertravel          |0.1.0               |Manifest: NOSIGNATURE
+		blockwardens-NeoForge-1.21.1-1.0.0.jar            |One Warden for each Ancient Ci|blockwardens                  |2.0.0               |Manifest: NOSIGNATURE
+		particlerain-4.0.4+1.21.1-neoforge.jar            |Particle Rain                 |particlerain                  |4.0.4               |Manifest: NOSIGNATURE
+		particular-1.21.1-NeoForge-1.6.1.jar              |Particular Reforged           |particular                    |1.6.1               |Manifest: NOSIGNATURE
+		Paxi-1.21.1-NeoForge-5.1.3.jar                    |Paxi                          |paxi                          |1.21.1-NeoForge-5.1.|Manifest: NOSIGNATURE
+		PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar    |Player Animation Library      |player_animation_library      |1.1.6+mc.1.21.1     |Manifest: NOSIGNATURE
+		player-animation-lib-forge-2.0.4+1.21.1.jar       |Player Animator               |playeranimator                |2.0.4+1.21.1        |Manifest: NOSIGNATURE
+		prickle-neoforge-1.21.1-21.1.11.jar               |PrickleMC                     |prickle                       |21.1.11             |Manifest: NOSIGNATURE
+		puzzleslib-v21.1.66-mc1.21.1+neoforge.jar         |Puzzles Lib                   |puzzleslib                    |21.1.66             |Manifest: NOSIGNATURE
+		Quick-Skin-NeoForge-1.21.1-5.0.3.jar              |Quick Skin                    |quickskin                     |5.0.3               |Manifest: NOSIGNATURE
+		recklesstrialchambers-1.21.1-NeoForge-1.0.1.jar   |RecklessTrialChambers         |recklesstrialchambers         |1.0.1               |Manifest: NOSIGNATURE
+		redstonetracks-1.21.1-neoforge-1.0.0.jar          |Redstone Tracks               |redstonetracks                |1.0.0               |Manifest: NOSIGNATURE
+		reliable_advancements-6.4.0+1.21.1-neoforge.jar   |Reliable Advancements         |reliable_advancements         |6.4.0+1.21.1        |Manifest: NOSIGNATURE
+		reliable_backpacks-neoforge-1.21.1-1.10.0.jar     |Reliable Backpacks            |reliable_backpacks            |1.10.0              |Manifest: NOSIGNATURE
+		reliable_recipes-3.9.0+1.21.1-neoforge.jar        |Reliable Recipes              |reliable_recipes              |3.9.0+1.21.1        |Manifest: NOSIGNATURE
+		reliable_remover-3.9.5+1.21.1-neoforge.jar        |Reliable Remover              |reliable_remover              |3.9.5+1.21.1        |Manifest: NOSIGNATURE
+		reliable_replacer-1.9.1+1.21.1-neoforge.jar       |Reliable Replacer             |reliable_replacer             |1.9.1+1.21.1        |Manifest: NOSIGNATURE
+		resourcefullib-neoforge-1.21-3.0.12.jar           |Resourceful Lib               |resourcefullib                |3.0.12              |Manifest: NOSIGNATURE
+		crosshairtweaks-1.21.1-neoforge-1.1.0.jar         |Rextinazor's better crosshair |crosshairtweaks               |1.1.0               |Manifest: NOSIGNATURE
+		rhino-2101.2.8-build.91.jar                       |Rhino                         |rhino                         |2101.2.8-build.91   |Manifest: NOSIGNATURE
+		sable-companion-common-1.21.1-1.6.0.jar           |Sable Companion               |sablecompanion                |1.6.0               |Manifest: NOSIGNATURE
+		ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar      |ScalableLux                   |scalablelux                   |0.3.0-alpha.0.8+1.21|Manifest: NOSIGNATURE
+		scholar-neoforge-1.21.1-1.2.11.jar                |Scholar                       |scholar                       |1.2.11              |Manifest: NOSIGNATURE
+		scorchingnether-1.21.1-1.3.0.jar                  |Scorching Nether              |scorchingnether               |1.21.1-1.3.0        |Manifest: NOSIGNATURE
+		screenshotgallery-neoforge-2.1.jar                |Screenshot Gallery            |screenshotgallery             |2.1                 |Manifest: NOSIGNATURE
+		Searchables-neoforge-1.21.1-1.0.2.jar             |Searchables                   |searchables                   |1.0.2               |Manifest: NOSIGNATURE
+		seedviewer-neoforge-1.21.1-1.0.0.jar              |Seed Viewer                   |seedviewer                    |1.0.0               |Manifest: NOSIGNATURE
+		server-i18n-api-1.5.2-1.21.3-neoforge.jar         |Server I18n API               |server_i18n_api               |1.5                 |Manifest: NOSIGNATURE
+		simplemenu-1.21.1-2.4.jar                         |Simple Menu                   |simplemenu                    |2.4                 |Manifest: NOSIGNATURE
+		voicechat-neoforge-1.21.1-2.6.27.jar              |Simple Voice Chat             |voicechat                     |1.21.1-2.6.27       |Manifest: NOSIGNATURE
+		smooth_animations-1.21.1-1.8.1-neoforge.jar       |Singleplayer Jitter Fix       |smooth_animations             |1.21.1-1.8.1        |Manifest: NOSIGNATURE
+		org.sinytra.connector-2.0.0-beta.17+1.21.1-mod.jar|Sinytra Connector             |connector                     |2.0.0-beta.17+1.21.1|Manifest: NOSIGNATURE
+		smart-stepup-camera-smoother-neoforge-mc1.21.1-0.3|Smart StepUp Camera Smoother  |stepup_camera_smoother        |0.3.1               |Manifest: NOSIGNATURE
+		sound-physics-remastered-neoforge-1.21.1-1.5.5.jar|Sound Physics Remastered      |sound_physics_remastered      |1.21.1-1.5.5        |Manifest: NOSIGNATURE
+		spark-1.10.124-neoforge.jar                       |spark                         |spark                         |1.10.124            |Manifest: NOSIGNATURE
+		sparsestructures-neoforge-1.21.1-3.0.jar          |SparseStructures              |sparsestructures              |3.0                 |Manifest: NOSIGNATURE
+		spawn-4.0.8-1.21.1.jar                            |Spawn                         |spawn                         |4.0.8-1.21.1        |Manifest: NOSIGNATURE
+		spectrafx-0.0.1.jar                               |SpectraFX                     |spectrafx                     |0.0.1               |Manifest: NOSIGNATURE
+		spelunkery-1.21.1-0.4.5-neoforge.jar              |Spelunkery                    |spelunkery                    |1.21.1-0.4.5        |Manifest: NOSIGNATURE
+		spiceoflife_classic-neoforge-2.16-1.21.1.jar      |Spice of Life: Classic Edition|solclassic                    |2.16+1.21.1         |Manifest: NOSIGNATURE
+		StepUp+-1.0.2.jar                                 |StepUp+                       |stepupplus                    |1.0.0               |Manifest: NOSIGNATURE
+		stevesrealisticsleep-1.12.1-neoforge-1.21.1.jar   |Steve's Realistic Sleep       |stevesrealisticsleep          |1.12.1              |Manifest: NOSIGNATURE
+		stormiespiders-neoforge-1.21.1-3.3.2.jar          |Stormie's Spiders             |stormiespiders                |3.3.2               |Manifest: NOSIGNATURE
+		structure_generation_improver-2.1.0-neoforge-1.21.|Structure Generation Improver |structure_generation_improver |2.1.0               |Manifest: NOSIGNATURE
+		sulfurcavesbackport-1.3.1-neoforge-1.21.1.jar     |Sulfur Caves Backport         |sulfurcavesbackport           |1.3.1               |Manifest: NOSIGNATURE
+		teallib-1.3.teal.jar                              |Teal Lib                      |teallib                       |1.3.teal            |Manifest: NOSIGNATURE
+		TemperatureBands-3.0.2-NeoForge-1.21.1.jar        |Temperature Bands             |temperaturebands              |3.0.2               |Manifest: NOSIGNATURE
+		the_beyond-1.0.1.jar                              |The Beyond                    |the_beyond                    |1.0.1               |Manifest: NOSIGNATURE
+		timm-1.1-neoforge-1.21.jar                        |The Immersive Music Mod       |timm                          |1.1                 |Manifest: NOSIGNATURE
+		threatengl-neoforge-2.0.4-release.10.jar          |ThreatenGL                    |threatengl                    |2.0.4-release.10    |Manifest: NOSIGNATURE
+		TinySkeletons-v21.1.0-1.21.1-NeoForge.jar         |Tiny Skeletons                |tinyskeletons                 |21.1.0              |Manifest: NOSIGNATURE
+		tnts_harder_beds-1.21.1-neoforge-2.0.0.jar        |TNT's Harder Beds (NeoForge po|tnts_harder_beds              |2.0.0               |Manifest: NOSIGNATURE
+		TRansition-1.0.27-1.21.1-neoforge-SNAPSHOT.jar    |TRansition                    |transition                    |1.0.27              |Manifest: NOSIGNATURE
+		TRender-1.0.17-1.21.1-neoforge-SNAPSHOT.jar       |TRender                       |trender                       |1.0.17              |Manifest: NOSIGNATURE
+		trialrework-1.3.1.jar                             |Trial Rework                  |trialrework                   |1.3.1               |Manifest: NOSIGNATURE
+		true-ending-1.21.1-neoforge-1.1.2d.jar            |True Ending: Ender Dragon Over|mr_limesplatus_ending         |1.1.2d              |Manifest: NOSIGNATURE
+		dhturbo-neoforge-1.21.1-1.6.1.jar                 |Turbo for Distant Horizons    |dhturbo                       |1.6.1               |Manifest: NOSIGNATURE
+		turbofps-1.9.0.jar                                |TurboFPS                      |turbofps                      |1.9.0               |Manifest: NOSIGNATURE
+		undergroundworlds-neoforge-3.0.3-1.21.1.jar       |Underground Worlds            |undergroundworlds             |3.0.3               |Manifest: NOSIGNATURE
+		undergroundworldbackport-3.2.2-port1.jar          |Underground Worlds Backport   |undergroundworldbackport      |3.2.2-port1         |Manifest: NOSIGNATURE
+		unflavoured_pipes-1.21.1-neoforge-1.2.1.jar       |Unflavoured Pipes (NeoForge po|unflavoured_pipes             |1.2.1               |Manifest: NOSIGNATURE
+		unfocused-neoforge-0.3.12-1.21.1-sgd.jar          |Unfocused                     |unfocused                     |0.3.12-1.21.1       |Manifest: 39:49:de:71:aa:93:11:75:fb:fa:30:e9:21:25:1c:45:a4:3c:1d:d8:d3:0c:26:bb:e0:ec:51:db:73:82:7e:d0
+		sawmill-1.21-1.9.3-neoforge.jar                   |Universal Sawmill             |sawmill                       |1.21-1.9.3          |Manifest: NOSIGNATURE
+		variantsandventures-neoforge-1.0.30-mc1.21.1.jar  |Variants&Ventures             |variantsandventures           |1.0.30              |Manifest: NOSIGNATURE
+		Vertigo-1.2.7-MC1.21.1_mapped_moj_1.21.1.jar      |Vertigo                       |vertigo                       |1.2.7               |Manifest: NOSIGNATURE
+		voice-physics-forge-neoforge-2.12.7-mc1.16.5-26.x.|Voice Physics                 |vc_audio_distance             |2.12.7              |Manifest: NOSIGNATURE
+		wab-1.21.1-1.3.2.jar                              |Wan's Ancient Beasts          |wan_ancient_beasts            |1.3.2               |Manifest: NOSIGNATURE
+		weathertweaks-1.21.1-neoforge-1.0.0.jar           |Weather Tweaks                |weathertweaks                 |1.0.0               |Manifest: NOSIGNATURE
+		wayd-neoforge-1.21.1-0.1.5.jar                    |What Are You Doing? Your Body |wayd                          |0.1.5               |Manifest: NOSIGNATURE
+		witherreincarnated-1.21.1-1.0.5.jar               |Wither Reincarnated           |witherreincarnated            |1.1.0               |Manifest: NOSIGNATURE
+		yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.ja|YetAnotherConfigLib           |yet_another_config_lib_v3     |3.8.2+1.21.1-neoforg|Manifest: NOSIGNATURE
+		YungsApi-1.21.1-NeoForge-5.1.9.jar                |YUNG's API                    |yungsapi                      |1.21.1-NeoForge-5.1.|Manifest: NOSIGNATURE
+		YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar|YUNG's Better Desert Temples  |betterdeserttemples           |1.21.1-NeoForge-4.1.|Manifest: NOSIGNATURE
+		YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar     |YUNG's Better Dungeons        |betterdungeons                |1.21.1-NeoForge-5.1.|Manifest: NOSIGNATURE
+		btsdhz_original-1.21.1-1.0.5.jar                  |原版精修                          |btsdhz_original               |1.0.5               |Manifest: NOSIGNATURE

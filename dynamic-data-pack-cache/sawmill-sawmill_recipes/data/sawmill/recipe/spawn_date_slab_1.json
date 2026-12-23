@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "spawn:date_planks"
+  },
+  "result": {
+    "id": "spawn:date_slab",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

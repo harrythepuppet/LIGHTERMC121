@@ -1,0 +1,23 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:rotten_log"
+    },
+    {
+      "item": "spawn:rotten_wood"
+    },
+    {
+      "item": "spawn:stripped_rotten_log"
+    },
+    {
+      "item": "spawn:stripped_rotten_wood"
+    }
+  ],
+  "result": {
+    "id": "minecraft:lectern",
+    "count": 1
+  },
+  "ingredient_count": 2,
+  "type": "sawmill:woodcutting"
+}

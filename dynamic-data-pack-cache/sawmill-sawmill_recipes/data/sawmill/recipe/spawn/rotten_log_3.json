@@ -1,0 +1,11 @@
+{
+  "group": "log",
+  "ingredient": {
+    "item": "spawn:rotten_wood"
+  },
+  "result": {
+    "id": "spawn:rotten_log",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

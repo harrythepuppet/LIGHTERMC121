@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "spawn:rotten_planks"
+  },
+  "result": {
+    "id": "spawn:rotten_stairs",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

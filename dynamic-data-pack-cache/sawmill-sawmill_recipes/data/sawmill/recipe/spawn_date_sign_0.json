@@ -1,0 +1,16 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:date_log"
+    },
+    {
+      "item": "spawn:stripped_date_log"
+    }
+  ],
+  "result": {
+    "id": "spawn:date_sign",
+    "count": 2
+  },
+  "type": "sawmill:woodcutting"
+}

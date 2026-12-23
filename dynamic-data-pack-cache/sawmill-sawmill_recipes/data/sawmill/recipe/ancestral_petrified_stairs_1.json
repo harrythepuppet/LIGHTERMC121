@@ -1,0 +1,11 @@
+{
+  "group": "planks",
+  "ingredient": {
+    "item": "ancestral:petrified_planks"
+  },
+  "result": {
+    "id": "ancestral:petrified_stairs",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}

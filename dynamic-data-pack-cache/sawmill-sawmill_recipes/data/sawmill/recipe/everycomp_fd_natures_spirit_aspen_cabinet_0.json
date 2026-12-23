@@ -1,0 +1,23 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "natures_spirit:aspen_log"
+    },
+    {
+      "item": "natures_spirit:aspen_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_aspen_log"
+    },
+    {
+      "item": "natures_spirit:stripped_aspen_wood"
+    }
+  ],
+  "result": {
+    "id": "everycomp:fd/natures_spirit/aspen_cabinet",
+    "count": 1
+  },
+  "ingredient_count": 2,
+  "type": "sawmill:woodcutting"
+}

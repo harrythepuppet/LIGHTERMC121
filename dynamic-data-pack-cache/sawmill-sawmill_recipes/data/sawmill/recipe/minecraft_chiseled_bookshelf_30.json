@@ -1,0 +1,22 @@
+{
+  "group": "logs",
+  "ingredient": [
+    {
+      "item": "spawn:rotten_log"
+    },
+    {
+      "item": "spawn:rotten_wood"
+    },
+    {
+      "item": "spawn:stripped_rotten_log"
+    },
+    {
+      "item": "spawn:stripped_rotten_wood"
+    }
+  ],
+  "result": {
+    "id": "minecraft:chiseled_bookshelf",
+    "count": 1
+  },
+  "type": "sawmill:woodcutting"
+}
