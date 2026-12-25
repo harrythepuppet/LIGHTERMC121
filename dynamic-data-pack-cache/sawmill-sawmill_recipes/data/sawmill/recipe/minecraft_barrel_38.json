@@ -2,16 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:ghaf_log"
+      "item": "spawn:date_log"
     },
     {
-      "item": "natures_spirit:ghaf_wood"
-    },
-    {
-      "item": "natures_spirit:stripped_ghaf_log"
-    },
-    {
-      "item": "natures_spirit:stripped_ghaf_wood"
+      "item": "spawn:stripped_date_log"
     }
   ],
   "result": {

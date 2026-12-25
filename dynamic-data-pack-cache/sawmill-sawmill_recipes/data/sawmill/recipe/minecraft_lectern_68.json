@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:saxaul_log"
+      "item": "natures_spirit:olive_log"
     },
     {
-      "item": "natures_spirit:saxaul_wood"
+      "item": "natures_spirit:olive_wood"
     },
     {
-      "item": "natures_spirit:stripped_saxaul_log"
+      "item": "natures_spirit:stripped_olive_log"
     },
     {
-      "item": "natures_spirit:stripped_saxaul_wood"
+      "item": "natures_spirit:stripped_olive_wood"
     }
   ],
   "result": {

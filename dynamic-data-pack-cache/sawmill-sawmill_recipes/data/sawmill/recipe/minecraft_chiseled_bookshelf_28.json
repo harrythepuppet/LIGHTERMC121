@@ -2,21 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:sugi_log"
+      "item": "mynethersdelight:powdery_block"
     },
     {
-      "item": "natures_spirit:sugi_wood"
-    },
-    {
-      "item": "natures_spirit:stripped_sugi_log"
-    },
-    {
-      "item": "natures_spirit:stripped_sugi_wood"
+      "item": "mynethersdelight:stripped_powdery_block"
     }
   ],
   "result": {
     "id": "minecraft:chiseled_bookshelf",
     "count": 1
   },
+  "ingredient_count": 3,
   "type": "sawmill:woodcutting"
 }

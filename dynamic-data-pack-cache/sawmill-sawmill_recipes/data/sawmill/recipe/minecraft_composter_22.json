@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "netherdescent:arisian_log"
+      "item": "natures_spirit:cedar_log"
     },
     {
-      "item": "netherdescent:arisian_wood"
+      "item": "natures_spirit:cedar_wood"
     },
     {
-      "item": "netherdescent:stripped_arisian_log"
+      "item": "natures_spirit:stripped_cedar_log"
     },
     {
-      "item": "netherdescent:stripped_arisian_wood"
+      "item": "natures_spirit:stripped_cedar_wood"
     }
   ],
   "result": {

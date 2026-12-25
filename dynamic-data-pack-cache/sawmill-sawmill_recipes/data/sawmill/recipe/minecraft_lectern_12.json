@@ -2,22 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:crimson_stem"
+      "item": "minecraft:bamboo_block"
     },
     {
-      "item": "minecraft:crimson_hyphae"
-    },
-    {
-      "item": "minecraft:stripped_crimson_stem"
-    },
-    {
-      "item": "minecraft:stripped_crimson_hyphae"
+      "item": "minecraft:stripped_bamboo_block"
     }
   ],
   "result": {
     "id": "minecraft:lectern",
     "count": 1
   },
-  "ingredient_count": 2,
+  "ingredient_count": 4,
   "type": "sawmill:woodcutting"
 }

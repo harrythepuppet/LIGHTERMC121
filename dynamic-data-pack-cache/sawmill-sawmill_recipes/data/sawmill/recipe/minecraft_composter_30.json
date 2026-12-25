@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "spawn:rotten_log"
+      "item": "minecraft:dark_oak_log"
     },
     {
-      "item": "spawn:rotten_wood"
+      "item": "minecraft:dark_oak_wood"
     },
     {
-      "item": "spawn:stripped_rotten_log"
+      "item": "minecraft:stripped_dark_oak_log"
     },
     {
-      "item": "spawn:stripped_rotten_wood"
+      "item": "minecraft:stripped_dark_oak_wood"
     }
   ],
   "result": {

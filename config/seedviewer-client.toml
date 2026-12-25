@@ -2,8 +2,8 @@
 #Allowed Values: PERFORMANCE, BALANCED, HIGH, ULTRA, MAX
 defaultPreviewQuality = "ULTRA"
 #The number of CPU threads used when opening a new Seed Viewer.
-# Default: 8
-# Range: 1 ~ 16
+# Default: 4
+# Range: 1 ~ 8
 defaultCpuThreads = 6
 #The highest Y level available on the height slider. Values are rounded to the nearest multiple of 16 when used.
 # Default: 512

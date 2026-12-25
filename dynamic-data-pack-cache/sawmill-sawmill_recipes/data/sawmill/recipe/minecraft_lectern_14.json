@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:fir_log"
+      "item": "natures_spirit:palo_verde_log"
     },
     {
-      "item": "natures_spirit:fir_wood"
+      "item": "natures_spirit:palo_verde_wood"
     },
     {
-      "item": "natures_spirit:stripped_fir_log"
+      "item": "natures_spirit:stripped_palo_verde_log"
     },
     {
-      "item": "natures_spirit:stripped_fir_wood"
+      "item": "natures_spirit:stripped_palo_verde_wood"
     }
   ],
   "result": {

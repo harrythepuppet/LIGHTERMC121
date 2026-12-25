@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:mahogany_log"
+      "item": "netherdescent:arisian_log"
     },
     {
-      "item": "natures_spirit:mahogany_wood"
+      "item": "netherdescent:arisian_wood"
     },
     {
-      "item": "natures_spirit:stripped_mahogany_log"
+      "item": "netherdescent:stripped_arisian_log"
     },
     {
-      "item": "natures_spirit:stripped_mahogany_wood"
+      "item": "netherdescent:stripped_arisian_wood"
     }
   ],
   "result": {

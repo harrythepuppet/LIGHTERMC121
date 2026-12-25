@@ -2,16 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "natures_spirit:coconut_log"
+      "item": "netherdescent:sythian_stem"
     },
     {
-      "item": "natures_spirit:coconut_wood"
+      "item": "netherdescent:sythian_hyphae"
     },
     {
-      "item": "natures_spirit:stripped_coconut_log"
+      "item": "netherdescent:stripped_sythian_stem"
     },
     {
-      "item": "natures_spirit:stripped_coconut_wood"
+      "item": "netherdescent:stripped_sythian_hyphae"
     }
   ],
   "result": {

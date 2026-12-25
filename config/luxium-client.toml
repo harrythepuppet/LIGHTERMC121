@@ -10,7 +10,7 @@ luxiumEnabled = true
 	entityShadowsEnabled = true
 	#Exact number of background NeoFlood solver threads. A value of 1 runs exactly one background source solve at a time; it is not a CPU multiplier. Maximum matches logical CPU count, capped at 24.
 	# Default: 1
-	# Range: 1 ~ 16
+	# Range: 1 ~ 8
 	worldTracingWorkers = 1
 	#Maximum light propagation radius in blocks. The effective radius is the smallest of this value and the light-level falloff reach; the packed source volume has a fixed maximum radius of 36 blocks. lowering it is the most direct performance lever because solver cost scales with the cube of the radius.
 	# Default: 36

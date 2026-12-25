@@ -165,3 +165,12 @@ StartupEvents.modifyCreativeTab('takesapillage:main_tab', event => {
 StartupEvents.modifyCreativeTab('ancestral:ancestral', event => {
   ctRemove(event, CT_ANC_EGGS)
 })
+
+// Wan's Ancient Beasts spawn eggs -> Spawn Eggs (Ancient Creatures group), out of Wan's tab
+const CT_WAB_EGGS = ['eater', 'walker', 'crusher', 'glider', 'soarer', 'surfer', 'toxlacanth'].map(n => 'wan_ancient_beasts:' + n + '_spawn_egg')
+StartupEvents.modifyCreativeTab('minecraft:spawn_eggs', event => {
+  ctAdd(event, CT_WAB_EGGS, 'spawn eggs wan ancient beasts')
+})
+StartupEvents.modifyCreativeTab('wan_ancient_beasts:wan_ancient_beasts', event => {
+  ctRemove(event, CT_WAB_EGGS)
+})

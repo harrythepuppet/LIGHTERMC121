@@ -1,15 +1,15 @@
-[01:28:28] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
-[01:28:28] [INIT] Loaded plugins:
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
-[01:28:28] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs71.plugin.KJSTPlugin
-[01:28:28] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs72.plugin.KJSTPlugin
-[01:28:28] [INIT] - com.teamtea.eclipticseasons.compat.kubejs.KubeJSPluginImpl
-[01:28:28] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
-[01:28:28] [INIT] - pie.ilikepiefoo.AdditionsPlugin
-[01:28:28] [INIT] - qinomed.kubejsdelight.KubeJSDelightPlugin
-[01:28:28] [INFO] client_scripts:main.js#2: Hello, World! (Loaded client example script)
-[01:28:28] [INFO] Loaded script client_scripts:main.js in 0.001 s
-[01:28:28] [INFO] Loaded 1/1 KubeJS client scripts in 0.015 s with 0 errors and 0 warnings
-[01:28:32] [INFO] Client resource reload complete!
+[06:11:37] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
+[06:11:37] [INIT] Loaded plugins:
+[06:11:37] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[06:11:37] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[06:11:37] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[06:11:37] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs71.plugin.KJSTPlugin
+[06:11:37] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs72.plugin.KJSTPlugin
+[06:11:37] [INIT] - com.teamtea.eclipticseasons.compat.kubejs.KubeJSPluginImpl
+[06:11:37] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[06:11:37] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[06:11:37] [INIT] - qinomed.kubejsdelight.KubeJSDelightPlugin
+[06:11:37] [INFO] client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[06:11:37] [INFO] Loaded script client_scripts:main.js in 0.001 s
+[06:11:37] [INFO] Loaded 1/1 KubeJS client scripts in 0.021 s with 0 errors and 0 warnings
+[06:11:43] [INFO] Client resource reload complete!

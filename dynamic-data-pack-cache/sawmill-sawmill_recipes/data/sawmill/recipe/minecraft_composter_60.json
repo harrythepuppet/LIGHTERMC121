@@ -2,10 +2,10 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "mynethersdelight:powdery_block"
+      "item": "natures_spirit:joshua_log"
     },
     {
-      "item": "mynethersdelight:stripped_powdery_block"
+      "item": "natures_spirit:stripped_joshua_log"
     }
   ],
   "result": {

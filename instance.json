@@ -3846,7 +3846,7 @@
         "file": "embeddium-1.0.15+mc1.21.1.jar",
         "type": "mods",
         "description": "A powerful, mod-friendly, FOSS client performance mod for NeoForge",
-        "disabled": false,
+        "disabled": true,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false,
@@ -4107,7 +4107,7 @@
         "file": "distant_horizons_memory_fix-0.1.1.jar",
         "type": "mods",
         "description": "Clean up leftover Distant Horizons worker threads.",
-        "disabled": false,
+        "disabled": true,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false,
@@ -51707,7 +51707,7 @@
         "file": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
         "type": "mods",
         "description": "Massively increase render distance without harming performance.",
-        "disabled": false,
+        "disabled": true,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false,
@@ -52321,7 +52321,7 @@
         "file": "seeu-neoforge-1.21.1-0.9.6.jar",
         "type": "mods",
         "description": "Makes distant players visible far beyond vanilla entity tracking, Compatible with Voxy and Distant Horizons",
-        "disabled": false,
+        "disabled": true,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false,
@@ -59204,17 +59204,6 @@
         "skipped": false
       },
       {
-        "name": "picturemode-neoforge-1.1.9-1.21.1-embeddium-dh.jar",
-        "version": "Unknown",
-        "optional": true,
-        "file": "picturemode-neoforge-1.1.9-1.21.1-embeddium-dh.jar",
-        "type": "mods",
-        "disabled": false,
-        "userAdded": true,
-        "wasSelected": true,
-        "skipped": false
-      },
-      {
         "name": "Borderless Window",
         "version": "Borderless Window 1.21.1 - NeoForge",
         "optional": true,
@@ -60384,7 +60373,7 @@
         "optional": true,
         "file": "luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix-embeddium.jar",
         "type": "mods",
-        "disabled": false,
+        "disabled": true,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false
@@ -60395,17 +60384,645 @@
         "optional": true,
         "file": "luxium-embeddium-bridge-0.1.7.jar",
         "type": "mods",
+        "disabled": true,
+        "userAdded": true,
+        "wasSelected": true,
+        "skipped": false
+      },
+      {
+        "name": "bosses_delight-1.21.1-neoforge-1.0.9.jar",
+        "version": "Unknown",
+        "optional": true,
+        "file": "bosses_delight-1.21.1-neoforge-1.0.9.jar",
+        "type": "mods",
         "disabled": false,
         "userAdded": true,
         "wasSelected": true,
         "skipped": false
+      },
+      {
+        "name": "picturemode-neoforge-1.1.9-1.21.1-embeddium-dh.jar",
+        "version": "Unknown",
+        "optional": true,
+        "file": "picturemode-neoforge-1.1.9-1.21.1-embeddium-dh.jar",
+        "type": "mods",
+        "disabled": true,
+        "userAdded": true,
+        "wasSelected": true,
+        "skipped": false
+      },
+      {
+        "name": "Sodium",
+        "version": "Sodium 0.8.15 for NeoForge 1.21.1",
+        "optional": true,
+        "file": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+        "type": "mods",
+        "description": "The fastest and most compatible rendering optimization mod for Minecraft. Now available for both NeoForge and Fabric!",
+        "disabled": false,
+        "userAdded": true,
+        "wasSelected": true,
+        "skipped": false,
+        "curseForgeProjectId": 394468,
+        "curseForgeFileId": 10139633,
+        "curseForgeProject": {
+          "id": 394468,
+          "name": "Sodium",
+          "authors": [
+            {
+              "id": 28746583,
+              "name": "JellySquid",
+              "url": "https://www.curseforge.com/members/jellysquid"
+            }
+          ],
+          "gameId": 432,
+          "summary": "The fastest and most compatible rendering optimization mod for Minecraft. Now available for both NeoForge and Fabric!",
+          "categories": [
+            {
+              "name": "Performance",
+              "slug": "performance",
+              "url": "https://www.curseforge.com/minecraft/mc-mods/performance",
+              "dateModified": "2024-01-16T06:56:01.057Z",
+              "gameId": 432,
+              "isClass": false,
+              "id": 6814,
+              "iconUrl": "https://media.forgecdn.net/avatars/933/987/638409849610531091.png",
+              "parentCategoryId": 6,
+              "classId": 6
+            }
+          ],
+          "status": 4,
+          "primaryCategoryId": 6814,
+          "classId": 6,
+          "slug": "sodium",
+          "isFeatured": false,
+          "dateModified": "2026-12-21T13:56:44.117Z",
+          "dateCreated": "2020-07-12T22:45:26.14Z",
+          "dateReleased": "2026-12-08T23:00:26.573Z",
+          "links": {
+            "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+            "wikiUrl": "https://github.com/CaffeineMC/sodium/wiki",
+            "issuesUrl": "https://github.com/CaffeineMC/sodium-fabric/issues",
+            "sourceUrl": "https://github.com/CaffeineMC/sodium"
+          },
+          "logo": {
+            "id": 284773,
+            "description": "",
+            "thumbnailUrl": "https://media.forgecdn.net/avatars/thumbnails/284/773/256/256/637298471098686391.png",
+            "title": "637298471098686391.png",
+            "url": "https://media.forgecdn.net/avatars/284/773/637298471098686391.png",
+            "modId": 394468
+          },
+          "allowModDistribution": true,
+          "screenshots": [
+            {
+              "id": 871366,
+              "description": "Sodium fixes many graphical issues with smooth lighting while underwater.",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/871/366/310/172/underwater-lighting.webp",
+              "title": "Underwater Lighting Improvements",
+              "url": "https://media.forgecdn.net/attachments/871/366/underwater-lighting.webp",
+              "modId": 394468
+            },
+            {
+              "id": 871367,
+              "description": "Sodium improves biome blending to use gradients across each block, making the effect look much smoother.",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/871/367/310/172/biome-blending.webp",
+              "title": "Biome Blending Improvements",
+              "url": "https://media.forgecdn.net/attachments/871/367/biome-blending.webp",
+              "modId": 394468
+            },
+            {
+              "id": 871368,
+              "description": "Sodium implements smooth lighting for all fluids, fixing a long-standing issue in Minecraft.",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/871/368/310/172/fluid-rendering.webp",
+              "title": "Fluid Rendering Improvements",
+              "url": "https://media.forgecdn.net/attachments/871/368/fluid-rendering.webp",
+              "modId": 394468
+            },
+            {
+              "id": 871369,
+              "description": "Sodium greatly improves the shading of blocks, fixing a number of bugs while making block shadows look more smooth and consistent.",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/871/369/310/172/block-shading.webp",
+              "title": "Block Shading Improvements",
+              "url": "https://media.forgecdn.net/attachments/871/369/block-shading.webp",
+              "modId": 394468
+            }
+          ],
+          "mainFileId": 10150780
+        },
+        "curseForgeFile": {
+          "id": 10139633,
+          "gameId": 432,
+          "isAvailable": true,
+          "displayName": "Sodium 0.8.15 for NeoForge 1.21.1",
+          "fileName": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+          "releaseType": 1,
+          "fileStatus": 4,
+          "fileDate": "2026-12-08T16:07:15.407Z",
+          "fileLength": 1298426,
+          "dependencies": [],
+          "alternateFileId": 0,
+          "modules": [
+            {
+              "fingerprint": 65467288,
+              "name": "META-INF"
+            },
+            {
+              "fingerprint": 2060738287,
+              "name": "net"
+            },
+            {
+              "fingerprint": 2033162507,
+              "name": "LICENSE.md"
+            },
+            {
+              "fingerprint": 1658709492,
+              "name": "sodium-icon.png"
+            }
+          ],
+          "isServerPack": false,
+          "hashes": [
+            {
+              "value": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+              "algo": 1
+            },
+            {
+              "value": "9015f18e87c91e2e963d16e7890394ea",
+              "algo": 2
+            }
+          ],
+          "sortableGameVersions": [
+            {
+              "gameVersionPadded": "0",
+              "gameVersion": "",
+              "gameVersionReleaseDate": "2022-12-08T00:00:00Z",
+              "gameVersionName": "Client"
+            },
+            {
+              "gameVersionPadded": "0000000001.0000000021.0000000001",
+              "gameVersion": "1.21.1",
+              "gameVersionReleaseDate": "2024-08-08T15:17:53.787Z",
+              "gameVersionName": "1.21.1"
+            },
+            {
+              "gameVersionPadded": "0",
+              "gameVersion": "",
+              "gameVersionReleaseDate": "2023-07-25T00:00:00Z",
+              "gameVersionName": "NeoForge"
+            }
+          ],
+          "gameVersions": [
+            "Client",
+            "1.21.1",
+            "NeoForge"
+          ],
+          "fileFingerprint": 4263970077,
+          "modId": 394468
+        },
+        "modrinthProject": {
+          "id": "AANobbMI",
+          "slug": "sodium",
+          "project_type": "mod",
+          "team": "4reLOAKe",
+          "title": "Sodium",
+          "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+          "body": "**This mod is the result of thousands of hours of development, and is made possible thanks to players like you.** If you would like to show a token of your appreciation for my work, and help support the development of Sodium in the process, then consider [buying me a coffee](https://caffeinemc.net/donate).\n\n[![Buy me a coffee](https://cdn.modrinth.com/data/cached_images/b888841adf2a7d4d76c5274d634c205ee88e9e20.png)](https://caffeinemc.net/donate)\n[![Join us on Discord](https://cdn.modrinth.com/data/cached_images/de7f2f606702569cd98fc1f6a0b29dbf817dd870.png)](https://caffeinemc.net/discord)\n\n---\n\n<center>\n <img src=\"https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e.png\" alt=\"Sodium 0.4 Comparison\"></img>\n <p>\n   <!-- This paragraph is load bearing, and ensures a margin is added before the following Markdown -->\n </p>\n</center>\n\nSodium is a powerful optimization mod for the Minecraft client, which greatly improves frame rates and micro-stutter, while fixing many graphical issues in Minecraft.\n\nUnlike other rendering-focused mods, it boasts wide compatibility with the wider modding ecosystem. And it does so without compromising on how the game looks, giving you that authentic block game feel.\n\n[![Available on Fabric](https://cdn.modrinth.com/data/cached_images/513035d1231a86dff137c74e04a5e64633593f10.png)](https://modrinth.com/mod/sodium/versions?l=fabric)\n[![Available on Quilt](https://cdn.modrinth.com/data/cached_images/a9ee492fd1a5fcbcc14d4105aa27be63f2518529.png)](https://modrinth.com/mod/sodium/versions?l=quilt)\n[![Available on NeoForge](https://cdn.modrinth.com/data/cached_images/b9ae07fbc26c08220b4856cb244f86904d0c172c.png)](https://modrinth.com/mod/sodium/versions?l=neoforge)\n\n<h1 id=\"installation\">📥 Installation Guide</h1>\n\nSodium is available for multiple mod loaders, but we recommend using [Fabric Loader](https://fabricmc.net/use) for the most simple and lightweight experience. If you are using a third-party launcher, it probably has built-in functionality to automatically install mod loaders. Once you have installed your mod loader, you can simply place Sodium into your _mods folder_ like anything else.\n\n**Not sure if you installed the mod correctly?** Check your _Video Settings_ screen in Minecraft, which should show our new and improved user interface for changing settings.\n\n**Not sure how to configure the mod?** Don't worry, you probably don't need to. By default, Sodium will enable all optimizations which are supported on your system, giving you the best experience possible. You should generally only change video settings related to performance and other advanced features if you are experiencing issues.\n\n**Need even more performance?** By design, Sodium only optimizes the rendering code of Minecraft. You should also install our other mods, such as [Lithium](https://modrinth.com/mod/lithium) (for MC 1.15+) and [Phosphor](https://modrinth.com/mod/phosphor) (for MC <1.19), to optimize the other parts of your game. This is done so that players can pick and choose which mods they want to use, but we generally recommend using [our entire collection](https://modrinth.com/user/jellysquid3).\n\n<h1 id=\"hardware-compatibility\">✅ Hardware Compatibility</h1>\n\n**Android devices (and some Windows-on-ARM devices) which use OpenGL translation layers (such as GL4ES, ANGLE, GLonD3D12 etc) are not supported and will have severe performance issues.**\n\nWe only provide official support for desktop graphics cards which have up-to-date drivers compatible with OpenGL 4.5 or newer. Most graphics cards released in the past 12 years will meet these requirements, including the following:\n\n- INTEL HD Graphics 500 Series (Skylake) or newer\n- NVIDIA GeForce 400 Series (Fermi) or newer\n- AMD Radeon HD 7000 Series (GCN 1) or newer\n\n**Nearly all desktop graphics cards that are already compatible with Minecraft (which requires OpenGL 3.3) should also work with Sodium.** But our team cannot ensure compatibility or provide support for older graphics cards, and they may not work with future versions of Sodium.\n\n**If you are running into problems, you should [make sure that your graphics drivers are up-to-date](https://github.com/CaffeineMC/sodium/wiki/Driver-Compatibility).** Out-of-date graphics drivers are often the reason for most crashes, rendering bugs, and performance issues.\n\n# 🐛 How to Report Issues\n\nPlease use the [issue tracker](https://github.com/CaffeineMC/sodium/issues) linked at the top of the page to report bugs, crashes, and other issues. Make sure you include information about the mods you are using, and attach any crash/log files you have.\n\n---\n\n_**Note:** The level of performance you see while using the Sodium mod will vary depending on exact hardware and software configuration. For all performance comparisons provided on this page, we used a computer with integrated graphics which we believe to be representative of the casual player._\n\n<sup>_**Hardware configuration:** Intel Core i7-1165G7 (4c/8t, up to 4.70 GHz) with Intel Xe Graphics (96 EUs, up to 1.30 GHz), 2x16 GB DDR4-3200._</sup>\n<sup>_**Software configuration:** Fedora 41, Linux 6.12.4, Mesa 24.3.4, Prism Launcher 9.1, OpenJDK 21.0.7 runtime (as packaged by distribution), Fabric Loader 0.16.10._</sup>\n\n---\n\n<img src=\"https://cdn.modrinth.com/data/cached_images/e40ae9edc74c6d5b07fd33b61aeeec4b2defd6b9_0.webp\" height=\"42\"></img>",
+          "published": "2021-01-03T00:53:34.185936Z",
+          "updated": "2026-12-08T17:00:48.347208Z",
+          "status": "approved",
+          "license": {
+            "id": "LicenseRef-Polyform-Shield-1.0.0",
+            "name": "",
+            "url": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md"
+          },
+          "client_side": "required",
+          "server_side": "unsupported",
+          "categories": [
+            "optimization"
+          ],
+          "loaders": [
+            "fabric",
+            "neoforge",
+            "quilt"
+          ],
+          "icon_url": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+          "issues_url": "https://github.com/CaffeineMC/sodium/issues",
+          "source_url": "https://github.com/CaffeineMC/sodium",
+          "wiki_url": "https://github.com/CaffeineMC/sodium/wiki",
+          "discord_url": "https://caffeinemc.net/discord",
+          "donation_urls": [
+            {
+              "id": "ko-fi",
+              "platform": "Ko-fi",
+              "url": "https://caffeinemc.net/donate"
+            }
+          ],
+          "gallery": [
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758.webp",
+              "featured": false,
+              "title": "Underwater Lighting Improvements",
+              "description": "Sodium fixes many graphical issues with smooth lighting while underwater.",
+              "created": "2023-06-25T21:35:39.891789Z",
+              "ordering": 0.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502.webp",
+              "featured": false,
+              "title": "Biome Blending Improvements",
+              "description": "Sodium improves biome blending to use gradients across each block, making the effect look much smoother.",
+              "created": "2023-06-25T21:32:36.805733Z",
+              "ordering": 1.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b.webp",
+              "featured": false,
+              "title": "Fluid Rendering Improvements",
+              "description": "Sodium implements smooth lighting for all fluids, fixing a long-standing issue in Minecraft.",
+              "created": "2023-06-25T21:34:46.764479Z",
+              "ordering": 10.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+              "featured": false,
+              "title": "Block Shading Improvements",
+              "description": "Sodium greatly improves the shading of blocks, fixing a number of bugs while making block shadows look more smooth and consistent.",
+              "created": "2023-06-25T21:36:48.985787Z",
+              "ordering": 30.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e.png",
+              "featured": false,
+              "title": "Sodium 0.5.2",
+              "description": "Sodium greatly optimizes the game's renderer to be faster and more efficient, which can often result in FPS improvements of 300% or more.",
+              "created": "2023-08-19T17:00:08.788447Z",
+              "ordering": 999.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/AANobbMI/images/c39debea7fc623306e9c45148084585399fc59ee.webp",
+              "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/c39debea7fc623306e9c45148084585399fc59ee.webp",
+              "featured": false,
+              "title": "Sodium 0.4.1",
+              "description": "Sodium greatly optimizes the game's renderer to be faster and more efficient, which can often result in FPS improvements of 300% or more.",
+              "created": "2023-06-25T21:30:34.663388Z",
+              "ordering": 1000.0
+            }
+          ]
+        },
+        "modrinthVersion": {
+          "id": "npJ9iftz",
+          "project_id": "AANobbMI",
+          "author_id": "TEZXhE2U",
+          "name": "Sodium 0.8.15 for NeoForge 1.21.1",
+          "version_number": "mc1.21.1-0.8.15-neoforge",
+          "changelog": "Sodium 0.8.15 is a hotfix for fixing version constraints.",
+          "date_published": "2026-12-08T16:07:21.200167Z",
+          "version_type": "release",
+          "files": [
+            {
+              "hashes": {
+                "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
+                "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+              },
+              "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+              "filename": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+              "primary": true,
+              "size": 1298426
+            }
+          ],
+          "dependencies": [],
+          "game_versions": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "neoforge"
+          ]
+        }
+      },
+      {
+        "name": "sgvulkanite-0.1.0+mc1.21.1-neoforge(2)-obfuscated.jar",
+        "version": "Unknown",
+        "optional": true,
+        "file": "sgvulkanite-0.1.0+mc1.21.1-neoforge(2)-obfuscated.jar",
+        "type": "mods",
+        "disabled": false,
+        "userAdded": true,
+        "wasSelected": true,
+        "skipped": false
+      },
+      {
+        "name": "Picture Mode",
+        "version": "Picture Mode 1.1.9",
+        "optional": true,
+        "file": "picturemode-neoforge-1.1.9-1.21.1.jar",
+        "type": "mods",
+        "description": "This mod adds an isometric view of the world dedicated for taking pictures.",
+        "disabled": false,
+        "userAdded": true,
+        "wasSelected": true,
+        "skipped": false,
+        "curseForgeProjectId": 1461755,
+        "curseForgeFileId": 10142069,
+        "curseForgeProject": {
+          "id": 1461755,
+          "name": "Picture Mode",
+          "authors": [
+            {
+              "id": 137779845,
+              "name": "icanttellyou",
+              "url": "https://www.curseforge.com/members/icanttellyou"
+            }
+          ],
+          "gameId": 432,
+          "summary": "This mod adds an isometric view of the world dedicated for taking pictures.",
+          "categories": [
+            {
+              "name": "Utility & QoL",
+              "slug": "utility-qol",
+              "url": "https://www.curseforge.com/minecraft/mc-mods/utility-qol",
+              "dateModified": "2021-11-17T11:45:09.143Z",
+              "gameId": 432,
+              "isClass": false,
+              "id": 5191,
+              "iconUrl": "https://media.forgecdn.net/avatars/456/558/637727379086405233.png",
+              "parentCategoryId": 6,
+              "classId": 6
+            },
+            {
+              "name": "Cosmetic",
+              "slug": "cosmetic",
+              "url": "https://www.curseforge.com/minecraft/mc-mods/cosmetic",
+              "dateModified": "2014-05-08T17:42:35.597Z",
+              "gameId": 432,
+              "isClass": false,
+              "id": 424,
+              "iconUrl": "https://media.forgecdn.net/avatars/6/39/635351497555976928.png",
+              "parentCategoryId": 6,
+              "classId": 6
+            }
+          ],
+          "status": 4,
+          "primaryCategoryId": 424,
+          "classId": 6,
+          "slug": "picture-mode",
+          "isFeatured": false,
+          "dateModified": "2026-12-10T15:17:30.087Z",
+          "dateCreated": "2026-02-25T09:24:15.3Z",
+          "dateReleased": "2026-12-08T18:11:41.317Z",
+          "links": {
+            "websiteUrl": "https://www.curseforge.com/minecraft/mc-mods/picture-mode",
+            "issuesUrl": "https://codeberg.org/icanttellyou/PictureMode/issues",
+            "sourceUrl": "https://codeberg.org/icanttellyou/PictureMode"
+          },
+          "logo": {
+            "id": 1677077,
+            "description": "",
+            "thumbnailUrl": "https://media.forgecdn.net/avatars/thumbnails/1677/77/256/256/639066189667603642.png",
+            "title": "639066189667603642.png",
+            "url": "https://media.forgecdn.net/avatars/1677/77/639066189667603642.png",
+            "modId": 1461755
+          },
+          "allowModDistribution": true,
+          "screenshots": [
+            {
+              "id": 1550756,
+              "description": "",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/1550/756/310/172/1-png.png",
+              "title": "Fog example screenshot",
+              "url": "https://media.forgecdn.net/attachments/1550/756/1-png.png",
+              "modId": 1461755
+            },
+            {
+              "id": 1550757,
+              "description": "",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/1550/757/310/172/2-png.png",
+              "title": "Panning example screenshot",
+              "url": "https://media.forgecdn.net/attachments/1550/757/2-png.png",
+              "modId": 1461755
+            },
+            {
+              "id": 1550761,
+              "description": "",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/1550/761/310/172/3-png.png",
+              "title": "Terrain example screenshot",
+              "url": "https://media.forgecdn.net/attachments/1550/761/3-png.png",
+              "modId": 1461755
+            },
+            {
+              "id": 1551314,
+              "description": "",
+              "thumbnailUrl": "https://media.forgecdn.net/attachments/thumbnails/1551/314/310/172/picture-mdoe-4-jpeg.jpeg",
+              "title": "Filters showcase",
+              "url": "https://media.forgecdn.net/attachments/1551/314/picture-mdoe-4-jpeg.jpeg",
+              "modId": 1461755
+            }
+          ],
+          "mainFileId": 10142084
+        },
+        "curseForgeFile": {
+          "id": 10142069,
+          "gameId": 432,
+          "isAvailable": true,
+          "displayName": "Picture Mode 1.1.9",
+          "fileName": "picturemode-neoforge-1.1.9-1.21.1.jar",
+          "releaseType": 1,
+          "fileStatus": 4,
+          "fileDate": "2026-12-08T18:11:27.737Z",
+          "fileLength": 385077,
+          "dependencies": [
+            {
+              "fileId": 0,
+              "modId": 667299,
+              "relationType": 2
+            }
+          ],
+          "alternateFileId": 0,
+          "modules": [
+            {
+              "fingerprint": 2260516422,
+              "name": "META-INF"
+            },
+            {
+              "fingerprint": 1516114674,
+              "name": "mod"
+            },
+            {
+              "fingerprint": 510069436,
+              "name": "pack.mcmeta"
+            },
+            {
+              "fingerprint": 3085659991,
+              "name": "picturemode-common.mixins.json"
+            },
+            {
+              "fingerprint": 2653712016,
+              "name": "picturemode-forgelike.mixins.json"
+            },
+            {
+              "fingerprint": 304501468,
+              "name": "assets"
+            },
+            {
+              "fingerprint": 3293173626,
+              "name": "data"
+            }
+          ],
+          "isServerPack": false,
+          "hashes": [
+            {
+              "value": "79f6622967400de2149e3dcd062256d602fe1010",
+              "algo": 1
+            },
+            {
+              "value": "773207e07cff6c4dbd781693a8efe6cb",
+              "algo": 2
+            }
+          ],
+          "sortableGameVersions": [
+            {
+              "gameVersionPadded": "0",
+              "gameVersion": "",
+              "gameVersionReleaseDate": "2022-12-08T00:00:00Z",
+              "gameVersionName": "Client"
+            },
+            {
+              "gameVersionPadded": "0000000001.0000000021.0000000001",
+              "gameVersion": "1.21.1",
+              "gameVersionReleaseDate": "2024-08-08T15:17:53.787Z",
+              "gameVersionName": "1.21.1"
+            },
+            {
+              "gameVersionPadded": "0",
+              "gameVersion": "",
+              "gameVersionReleaseDate": "2023-07-25T00:00:00Z",
+              "gameVersionName": "NeoForge"
+            }
+          ],
+          "gameVersions": [
+            "Client",
+            "1.21.1",
+            "NeoForge"
+          ],
+          "fileFingerprint": 1868554771,
+          "modId": 1461755
+        },
+        "modrinthProject": {
+          "id": "kFU5UCQz",
+          "slug": "picture-mode",
+          "project_type": "mod",
+          "team": "1RFO6GsX",
+          "title": "Picture Mode",
+          "description": "This mod adds an isometric view of the world dedicated for taking pictures.",
+          "body": "<center>\n    <p align=\"center\">\n        <img src=\"https://raw.githubusercontent.com/forkiesassds/PictureMode/refs/heads/rewrite/banner.png\" alt=\"Picture Mode Banner\"/>\n    </p>\n    <hr/>\n</center>\n\nPicture Mode is a mod that adds an isometric picture taking mode to Minecraft.\nIt is inspired by the Photo Mode from Better than Adventure. The interface is simple to use\nand the isometric perspective gives a unique way to capture images of structures.\n\n## Features\n- An isometric perspective for screenshotting\n- Controls for the camera orientation\n- Panning controls for advanced cropping\n- Environment controls to make the image more pretty\n- Filters to spice up your screenshots\n\n## Screenshot\nBelow is a screenshot of the main interface of the mod.\n![Picture Mode main interface screenshot](https://raw.githubusercontent.com/forkiesassds/PictureMode/refs/heads/rewrite/img.png)\n\n## Disabling for a dimension\nServer owners or modpack makers can disable Picture Mode in a dimension by adding its\ndimension type to the `picturemode:disabled` tag. The button will be disabled once \nthe player is in a dimension of the disabled type\n\n## Credits\nThanks to the Better than Adventure! team for the original Photo Mode, which is a huge inspiration for this mod.\n\nThanks to Bestsoft100 for letting me use their shader code for the filters. ",
+          "published": "2026-01-12T18:58:08.511421Z",
+          "updated": "2026-12-08T18:11:35.501586Z",
+          "status": "approved",
+          "license": {
+            "id": "LGPL-3.0-only",
+            "name": "GNU Lesser General Public License v3.0 only"
+          },
+          "client_side": "required",
+          "server_side": "unsupported",
+          "categories": [
+            "social",
+            "utility"
+          ],
+          "loaders": [
+            "fabric",
+            "forge",
+            "neoforge",
+            "quilt"
+          ],
+          "icon_url": "https://cdn.modrinth.com/data/kFU5UCQz/d7ee2711be74c76223742cfcf30bf7038778e9ef_96.webp",
+          "issues_url": "https://codeberg.org/icanttellyou/PictureMode/issues",
+          "source_url": "https://codeberg.org/icanttellyou/PictureMode",
+          "donation_urls": [
+            {
+              "id": "ko-fi",
+              "platform": "Ko-fi",
+              "url": "https://ko-fi.com/ictyprojects"
+            }
+          ],
+          "gallery": [
+            {
+              "url": "https://cdn.modrinth.com/data/kFU5UCQz/images/553a8c4e0d78d5f399a79ed5d29c5794ac387f4e_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/kFU5UCQz/images/553a8c4e0d78d5f399a79ed5d29c5794ac387f4e.png",
+              "featured": true,
+              "title": "Terrain example screenshot",
+              "created": "2026-01-21T21:29:01.097210Z",
+              "ordering": 0.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/kFU5UCQz/images/4cd1a07fd667ae6c8747b60dc39399eef7efb9bc_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/kFU5UCQz/images/4cd1a07fd667ae6c8747b60dc39399eef7efb9bc.png",
+              "featured": false,
+              "title": "Panning example screenshot",
+              "created": "2026-01-21T21:29:33.245119Z",
+              "ordering": 0.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/kFU5UCQz/images/1daa0de1856f403c86c3e4591253d9e278b10160_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/kFU5UCQz/images/1daa0de1856f403c86c3e4591253d9e278b10160.png",
+              "featured": false,
+              "title": "Fog example screenshot",
+              "created": "2026-01-21T21:30:31.176278Z",
+              "ordering": 0.0
+            },
+            {
+              "url": "https://cdn.modrinth.com/data/kFU5UCQz/images/4084b72b9f1e0e58aeeb97447515f75d73238060_350.webp",
+              "raw_url": "https://cdn.modrinth.com/data/kFU5UCQz/images/4084b72b9f1e0e58aeeb97447515f75d73238060.png",
+              "featured": false,
+              "title": "Filters showcase",
+              "created": "2026-02-24T17:58:24.633293Z",
+              "ordering": 0.0
+            }
+          ]
+        },
+        "modrinthVersion": {
+          "id": "qYK3Z6z3",
+          "project_id": "kFU5UCQz",
+          "author_id": "W8JHl1c3",
+          "name": "Picture Mode 1.1.9",
+          "version_number": "1.1.9+1.21.1-neoforge",
+          "changelog": "## Additions\n- Added support for Minecraft 26.4",
+          "date_published": "2026-12-08T18:11:26.912959Z",
+          "version_type": "release",
+          "files": [
+            {
+              "hashes": {
+                "sha1": "79f6622967400de2149e3dcd062256d602fe1010",
+                "sha512": "1d239351e6022422df2110b958e11adfcb15bfedd63abe66022a901784035431f5524371c9c07fdbbfa659b2e40570e1d8599235ae659812cec3c9c033d26292"
+              },
+              "url": "https://cdn.modrinth.com/data/kFU5UCQz/versions/qYK3Z6z3/picturemode-neoforge-1.1.9%2B1.21.1.jar",
+              "filename": "picturemode-neoforge-1.1.9+1.21.1.jar",
+              "primary": true,
+              "size": 385077
+            }
+          ],
+          "dependencies": [
+            {
+              "project_id": "1eAoo2KR",
+              "dependency_type": "optional"
+            }
+          ],
+          "game_versions": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "neoforge"
+          ]
+        }
       }
     ],
     "ignoredUpdates": [],
     "ignoreAllUpdates": false,
     "vanillaInstance": true,
-    "lastPlayed": 1797895687650,
-    "numPlays": 330
+    "lastPlayed": 1798171864115,
+    "numPlays": 342
   },
   "id": "1.21.1",
   "complianceLevel": 1,

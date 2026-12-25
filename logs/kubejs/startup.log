@@ -1,103 +1,105 @@
-[01:28:28] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
-[01:28:28] [INIT] Loaded plugins:
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
-[01:28:28] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
-[01:28:28] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs71.plugin.KJSTPlugin
-[01:28:28] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs72.plugin.KJSTPlugin
-[01:28:28] [INIT] - com.teamtea.eclipticseasons.compat.kubejs.KubeJSPluginImpl
-[01:28:28] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
-[01:28:28] [INIT] - pie.ilikepiefoo.AdditionsPlugin
-[01:28:28] [INIT] - qinomed.kubejsdelight.KubeJSDelightPlugin
-[01:28:28] [INFO] startup_scripts:creative_tabs.js#10: Loaded Java class 'net.minecraft.core.registries.BuiltInRegistries'
-[01:28:28] [INFO] Loaded script startup_scripts:creative_tabs.js in 0.056 s
-[01:28:28] [INFO] startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
-[01:28:28] [INFO] Loaded script startup_scripts:main.js in 0.001 s
-[01:28:28] [INFO] Loaded script startup_scripts:raw_pie_crust.js in 0.002 s
-[01:28:28] [INFO] Loaded 3/3 KubeJS startup scripts in 0.566 s with 0 errors and 0 warnings
-[01:28:28] [INFO] Validated 3 files in kubejs/assets/ in 2ms
-[01:28:28] [INFO] Validated 0 files in kubejs/data/ in 0ms
-[01:29:00] [INFO] creative_tabs: colored cushions placed after pink_bed
-[01:29:00] [INFO] creative_tabs: natural clams +4/4
-[01:29:00] [INFO] creative_tabs: skip cushionwool:shelf_mushroom (java.lang.IllegalArgumentException: Itemstack 1 cushionwool:shelf_mushroom already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: natural shelf mushroom +0/1
-[01:29:00] [INFO] creative_tabs: skip minecraft:end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 minecraft:end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:sandy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:sandy_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:wealthy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:wealthy_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:gusty_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:gusty_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:withered_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:withered_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:dark_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:dark_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:ancient_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ancient_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:golden_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:golden_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip epfragments73:ruined_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ruined_end_portal_frame already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: functional portal frames +0/9
-[01:29:00] [INFO] creative_tabs: skip minecraft:ender_eye (java.lang.IllegalArgumentException: Itemstack 1 minecraft:ender_eye already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: tools eyes +8/9
-[01:29:00] [INFO] creative_tabs: tools gliders +17/17
-[01:29:00] [INFO] creative_tabs: tools baby buckets +3/3
-[01:29:00] [INFO] creative_tabs: skip takesapillage:ravager_horn (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:ravager_horn already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip takesapillage:music_disc_bastille_blues (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:music_disc_bastille_blues already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: tools pillage horn+disc +0/2
-[01:29:00] [INFO] creative_tabs: knives found: fight_club:diamond_dagger, fight_club:stone_dagger, fight_club:gold_dagger, fight_club:wood_dagger, fight_club:netherite_dagger, fight_club:iron_dagger, farmersdelight:netherite_knife, farmersdelight:golden_knife, farmersdelight:flint_knife, farmersdelight:diamond_knife, farmersdelight:iron_knife, firststeps:copper_knife
-[01:29:00] [INFO] creative_tabs: skip fight_club:stone_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:stone_dagger already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip fight_club:wood_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:wood_dagger already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: combat knives +10/12
-[01:29:00] [INFO] creative_tabs: skip minecraft:arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:arrow already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip natures_spirit:cheese_arrow (java.lang.IllegalArgumentException: Itemstack 1 natures_spirit:cheese_arrow already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip minecraft:spectral_arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:spectral_arrow already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: combat arrows +8/11
-[01:29:00] [INFO] creative_tabs: ingredients sherds +7/7
-[01:29:00] [INFO] creative_tabs: skip variantsandventures:verdant_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:verdant_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip variantsandventures:murk_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:murk_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip variantsandventures:gelid_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:gelid_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip variantsandventures:thicket_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:thicket_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: spawn eggs variants&ventures +0/4
-[01:29:00] [INFO] creative_tabs: skip takesapillage:archer_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:archer_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip takesapillage:skirmisher_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:skirmisher_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: skip takesapillage:legioner_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:legioner_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: spawn eggs pillage+ancestral +1/4
-[01:29:00] [INFO] creative_tabs: skip takesapillage:clay_golem_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:clay_golem_spawn_egg already exists in the tab's list)
-[01:29:00] [INFO] creative_tabs: spawn eggs clay golem +0/1
-[01:29:00] [INFO] creative_tabs: removing 167 kaolin/chalk/lantern items from Nature's Spirit tab
-[01:29:02] [INFO] creative_tabs: colored cushions placed after pink_bed
-[01:29:02] [INFO] creative_tabs: natural clams +4/4
-[01:29:02] [INFO] creative_tabs: skip cushionwool:shelf_mushroom (java.lang.IllegalArgumentException: Itemstack 1 cushionwool:shelf_mushroom already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: natural shelf mushroom +0/1
-[01:29:02] [INFO] creative_tabs: skip minecraft:end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 minecraft:end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:sandy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:sandy_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:wealthy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:wealthy_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:gusty_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:gusty_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:withered_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:withered_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:dark_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:dark_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:ancient_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ancient_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:golden_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:golden_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip epfragments73:ruined_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ruined_end_portal_frame already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: functional portal frames +0/9
-[01:29:02] [INFO] creative_tabs: skip minecraft:ender_eye (java.lang.IllegalArgumentException: Itemstack 1 minecraft:ender_eye already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: tools eyes +8/9
-[01:29:02] [INFO] creative_tabs: tools gliders +17/17
-[01:29:02] [INFO] creative_tabs: tools baby buckets +3/3
-[01:29:02] [INFO] creative_tabs: skip takesapillage:ravager_horn (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:ravager_horn already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip takesapillage:music_disc_bastille_blues (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:music_disc_bastille_blues already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: tools pillage horn+disc +0/2
-[01:29:02] [INFO] creative_tabs: knives found: fight_club:diamond_dagger, fight_club:stone_dagger, fight_club:gold_dagger, fight_club:wood_dagger, fight_club:netherite_dagger, fight_club:iron_dagger, farmersdelight:netherite_knife, farmersdelight:golden_knife, farmersdelight:flint_knife, farmersdelight:diamond_knife, farmersdelight:iron_knife, firststeps:copper_knife
-[01:29:02] [INFO] creative_tabs: skip fight_club:stone_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:stone_dagger already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip fight_club:wood_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:wood_dagger already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: combat knives +10/12
-[01:29:02] [INFO] creative_tabs: skip minecraft:arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:arrow already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip natures_spirit:cheese_arrow (java.lang.IllegalArgumentException: Itemstack 1 natures_spirit:cheese_arrow already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip minecraft:spectral_arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:spectral_arrow already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: combat arrows +8/11
-[01:29:02] [INFO] creative_tabs: ingredients sherds +7/7
-[01:29:02] [INFO] creative_tabs: skip variantsandventures:verdant_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:verdant_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip variantsandventures:murk_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:murk_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip variantsandventures:gelid_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:gelid_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip variantsandventures:thicket_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:thicket_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: spawn eggs variants&ventures +0/4
-[01:29:02] [INFO] creative_tabs: skip takesapillage:archer_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:archer_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip takesapillage:skirmisher_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:skirmisher_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: skip takesapillage:legioner_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:legioner_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: spawn eggs pillage+ancestral +1/4
-[01:29:02] [INFO] creative_tabs: skip takesapillage:clay_golem_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:clay_golem_spawn_egg already exists in the tab's list)
-[01:29:02] [INFO] creative_tabs: spawn eggs clay golem +0/1
-[01:29:02] [INFO] creative_tabs: removing 167 kaolin/chalk/lantern items from Nature's Spirit tab
+[06:11:36] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
+[06:11:36] [INIT] Loaded plugins:
+[06:11:36] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[06:11:36] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[06:11:36] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[06:11:36] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs71.plugin.KJSTPlugin
+[06:11:36] [INIT] - dev.uncandango.kubejstweaks.kubejs.kjs72.plugin.KJSTPlugin
+[06:11:36] [INIT] - com.teamtea.eclipticseasons.compat.kubejs.KubeJSPluginImpl
+[06:11:36] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[06:11:36] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[06:11:36] [INIT] - qinomed.kubejsdelight.KubeJSDelightPlugin
+[06:11:37] [INFO] startup_scripts:creative_tabs.js#10: Loaded Java class 'net.minecraft.core.registries.BuiltInRegistries'
+[06:11:37] [INFO] Loaded script startup_scripts:creative_tabs.js in 0.103 s
+[06:11:37] [INFO] startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
+[06:11:37] [INFO] Loaded script startup_scripts:main.js in 0.001 s
+[06:11:37] [INFO] Loaded script startup_scripts:raw_pie_crust.js in 0.001 s
+[06:11:37] [INFO] Loaded 3/3 KubeJS startup scripts in 1.26 s with 0 errors and 0 warnings
+[06:11:37] [INFO] Validated 3 files in kubejs/assets/ in 4ms
+[06:11:37] [INFO] Validated 0 files in kubejs/data/ in 0ms
+[06:12:30] [INFO] creative_tabs: colored cushions placed after pink_bed
+[06:12:30] [INFO] creative_tabs: natural clams +4/4
+[06:12:30] [INFO] creative_tabs: skip cushionwool:shelf_mushroom (java.lang.IllegalArgumentException: Itemstack 1 cushionwool:shelf_mushroom already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: natural shelf mushroom +0/1
+[06:12:30] [INFO] creative_tabs: skip minecraft:end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 minecraft:end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:sandy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:sandy_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:wealthy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:wealthy_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:gusty_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:gusty_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:withered_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:withered_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:dark_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:dark_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:ancient_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ancient_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:golden_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:golden_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip epfragments73:ruined_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ruined_end_portal_frame already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: functional portal frames +0/9
+[06:12:30] [INFO] creative_tabs: skip minecraft:ender_eye (java.lang.IllegalArgumentException: Itemstack 1 minecraft:ender_eye already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: tools eyes +8/9
+[06:12:30] [INFO] creative_tabs: tools gliders +17/17
+[06:12:30] [INFO] creative_tabs: tools baby buckets +3/3
+[06:12:30] [INFO] creative_tabs: skip takesapillage:ravager_horn (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:ravager_horn already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip takesapillage:music_disc_bastille_blues (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:music_disc_bastille_blues already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: tools pillage horn+disc +0/2
+[06:12:30] [INFO] creative_tabs: knives found: fight_club:diamond_dagger, fight_club:stone_dagger, fight_club:gold_dagger, fight_club:wood_dagger, fight_club:netherite_dagger, fight_club:iron_dagger, farmersdelight:netherite_knife, farmersdelight:golden_knife, farmersdelight:flint_knife, farmersdelight:diamond_knife, farmersdelight:iron_knife, firststeps:copper_knife
+[06:12:30] [INFO] creative_tabs: skip fight_club:stone_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:stone_dagger already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip fight_club:wood_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:wood_dagger already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: combat knives +10/12
+[06:12:30] [INFO] creative_tabs: skip minecraft:arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:arrow already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip natures_spirit:cheese_arrow (java.lang.IllegalArgumentException: Itemstack 1 natures_spirit:cheese_arrow already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip minecraft:spectral_arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:spectral_arrow already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: combat arrows +8/11
+[06:12:30] [INFO] creative_tabs: ingredients sherds +7/7
+[06:12:30] [INFO] creative_tabs: skip variantsandventures:verdant_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:verdant_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip variantsandventures:murk_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:murk_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip variantsandventures:gelid_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:gelid_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip variantsandventures:thicket_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:thicket_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: spawn eggs variants&ventures +0/4
+[06:12:30] [INFO] creative_tabs: skip takesapillage:archer_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:archer_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip takesapillage:skirmisher_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:skirmisher_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: skip takesapillage:legioner_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:legioner_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: spawn eggs pillage+ancestral +1/4
+[06:12:30] [INFO] creative_tabs: skip takesapillage:clay_golem_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:clay_golem_spawn_egg already exists in the tab's list)
+[06:12:30] [INFO] creative_tabs: spawn eggs clay golem +0/1
+[06:12:30] [INFO] creative_tabs: spawn eggs wan ancient beasts +7/7
+[06:12:31] [INFO] creative_tabs: removing 167 kaolin/chalk/lantern items from Nature's Spirit tab
+[06:12:34] [INFO] creative_tabs: colored cushions placed after pink_bed
+[06:12:34] [INFO] creative_tabs: natural clams +4/4
+[06:12:34] [INFO] creative_tabs: skip cushionwool:shelf_mushroom (java.lang.IllegalArgumentException: Itemstack 1 cushionwool:shelf_mushroom already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: natural shelf mushroom +0/1
+[06:12:34] [INFO] creative_tabs: skip minecraft:end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 minecraft:end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:sandy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:sandy_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:wealthy_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:wealthy_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:gusty_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:gusty_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:withered_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:withered_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:dark_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:dark_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:ancient_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ancient_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:golden_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:golden_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip epfragments73:ruined_end_portal_frame (java.lang.IllegalArgumentException: Itemstack 1 epfragments73:ruined_end_portal_frame already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: functional portal frames +0/9
+[06:12:34] [INFO] creative_tabs: skip minecraft:ender_eye (java.lang.IllegalArgumentException: Itemstack 1 minecraft:ender_eye already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: tools eyes +8/9
+[06:12:34] [INFO] creative_tabs: tools gliders +17/17
+[06:12:34] [INFO] creative_tabs: tools baby buckets +3/3
+[06:12:34] [INFO] creative_tabs: skip takesapillage:ravager_horn (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:ravager_horn already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip takesapillage:music_disc_bastille_blues (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:music_disc_bastille_blues already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: tools pillage horn+disc +0/2
+[06:12:34] [INFO] creative_tabs: knives found: fight_club:diamond_dagger, fight_club:stone_dagger, fight_club:gold_dagger, fight_club:wood_dagger, fight_club:netherite_dagger, fight_club:iron_dagger, farmersdelight:netherite_knife, farmersdelight:golden_knife, farmersdelight:flint_knife, farmersdelight:diamond_knife, farmersdelight:iron_knife, firststeps:copper_knife
+[06:12:34] [INFO] creative_tabs: skip fight_club:stone_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:stone_dagger already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip fight_club:wood_dagger (java.lang.IllegalArgumentException: Itemstack 1 fight_club:wood_dagger already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: combat knives +10/12
+[06:12:34] [INFO] creative_tabs: skip minecraft:arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:arrow already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip natures_spirit:cheese_arrow (java.lang.IllegalArgumentException: Itemstack 1 natures_spirit:cheese_arrow already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip minecraft:spectral_arrow (java.lang.IllegalArgumentException: Itemstack 1 minecraft:spectral_arrow already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: combat arrows +8/11
+[06:12:34] [INFO] creative_tabs: ingredients sherds +7/7
+[06:12:34] [INFO] creative_tabs: skip variantsandventures:verdant_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:verdant_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip variantsandventures:murk_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:murk_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip variantsandventures:gelid_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:gelid_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip variantsandventures:thicket_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 variantsandventures:thicket_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: spawn eggs variants&ventures +0/4
+[06:12:34] [INFO] creative_tabs: skip takesapillage:archer_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:archer_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip takesapillage:skirmisher_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:skirmisher_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: skip takesapillage:legioner_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:legioner_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: spawn eggs pillage+ancestral +1/4
+[06:12:34] [INFO] creative_tabs: skip takesapillage:clay_golem_spawn_egg (java.lang.IllegalArgumentException: Itemstack 1 takesapillage:clay_golem_spawn_egg already exists in the tab's list)
+[06:12:34] [INFO] creative_tabs: spawn eggs clay golem +0/1
+[06:12:34] [INFO] creative_tabs: spawn eggs wan ancient beasts +7/7
+[06:12:35] [INFO] creative_tabs: removing 167 kaolin/chalk/lantern items from Nature's Spirit tab

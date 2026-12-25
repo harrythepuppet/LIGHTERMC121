@@ -2,16 +2,21 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "minecraft:bamboo_block"
+      "item": "natures_spirit:cypress_log"
     },
     {
-      "item": "minecraft:stripped_bamboo_block"
+      "item": "natures_spirit:cypress_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_cypress_log"
+    },
+    {
+      "item": "natures_spirit:stripped_cypress_wood"
     }
   ],
   "result": {
     "id": "minecraft:barrel",
     "count": 1
   },
-  "ingredient_count": 3,
   "type": "sawmill:woodcutting"
 }

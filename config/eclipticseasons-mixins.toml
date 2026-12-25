@@ -115,3 +115,14 @@ version = 4
 		MixinAbstractBlockRenderer = true
 		MixinBlockRenderer = true
 		MixinFabricVanillaModelEncoder = true
+
+	[compat.sodium]
+		Mixin_FoliageColorSource = true
+		Mixin_ColorSource = true
+		MixinAbstractBlockRenderContext = true
+		MixinBlockOcclusionCache = true
+		MixinBlockRenderer = true
+		MixinBlockRenderTask = true
+		MixinClonedChunkSection = true
+		MixinLevelSlice = true
+		MixinNeoForgeModelAccess = true

@@ -2,10 +2,16 @@
   "group": "logs",
   "ingredient": [
     {
-      "item": "netherdescent:embur_hyphae"
+      "item": "natures_spirit:willow_log"
     },
     {
-      "item": "netherdescent:stripped_embur_hyphae"
+      "item": "natures_spirit:willow_wood"
+    },
+    {
+      "item": "natures_spirit:stripped_willow_log"
+    },
+    {
+      "item": "natures_spirit:stripped_willow_wood"
     }
   ],
   "result": {
